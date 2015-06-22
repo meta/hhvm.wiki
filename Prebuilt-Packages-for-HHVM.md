@@ -21,3 +21,9 @@ These distributions were previously supported, and are still receiving updates t
 * [Amazon Linux](Amazon Linux)
 * [Prebuilt Packages on Arch Linux](Prebuilt Packages on Arch Linux)
 * [Ulyaoth Repository](Prebuilt Ulyaoth Repository)
+
+### Prebuilt VMs
+
+Although unsupported by the HHVM team, some community members provide tools and configurations to bring up a preconfigured VM with HHVM (and often other software) installed.
+
+* [PuPHPet](https://puphpet.com/) -- a huge array of options, including HHVM and nginx, to generate a [Vagrant](https://www.vagrantup.com/) configuration
