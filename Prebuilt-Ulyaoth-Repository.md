@@ -1,3 +1,5 @@
+**This is a community-provided resource, and not supported by the HHVM team**
+
 To install the repository please visit:
 
 ```
