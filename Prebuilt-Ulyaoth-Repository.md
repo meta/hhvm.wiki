@@ -19,3 +19,4 @@ We currently support:
 - RHEL 7
 - CentOS 7
 - OracleLinux 7
+- Scientific Linux 7
