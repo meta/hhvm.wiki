@@ -25,14 +25,12 @@ sudo apt-get install autoconf automake binutils-dev build-essential cmake g++ ga
 git clone git://github.com/facebook/hhvm.git --depth=1
 cd hhvm
 git submodule update --init --recursive
-cd ..
 ```
 
 ### Building HHVM
 
 Please ensure that your machine has more than 1GB of RAM. Expect a long compilation time if you are compiling on a virtual machine with one virtual core.
 ```sh
-cd hhvm
 cmake -DMYSQL_UNIX_SOCK_ADDR=/var/run/mysqld/mysqld.sock .
 make -j [number_of_processor_cores] # eg. make -j 4
 sudo make install
