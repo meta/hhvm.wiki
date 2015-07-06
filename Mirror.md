@@ -5,4 +5,3 @@ Current mirrors:
 * http://mirror.yourwebhoster.eu/hhvm/ (NL)
 * http://mirror.mephi.ru/hhvm/ (RU)
 * http://hhvm.bauerj.eu/ (DE)
-* http://mirrors.hypo.cn/hhvm/ (CN)
