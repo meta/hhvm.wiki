@@ -1,3 +1,5 @@
+**Cygwin support (and Windows support in general) is nowhere near complete. Don't expect HHVM to even get anywhere close to building on Windows. These directions are for anyone interested in taking on the (monumental) task of continuing the Windows port.**
+
 # Cygwin Build
 
 __Note__: You must have the 64Bit version of Cygwin to be able to build HHVM.
