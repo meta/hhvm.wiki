@@ -62,14 +62,6 @@ If you prefix "filename" with pipe character " | ", e.g. |access.log, logging wi
     # enable or disable hphp_log() that can be called from PHP code
     ApplicationLog = true
 
-    # Log aggregator logs one line per several errors, grouped by error's
-    # stacktraces. It can also save errors to a specified database.
-    Aggregator = false
-    Aggregator {
-      File = filename
-      Database = [username[:password]@]server[:port][/database]
-      SleepSeconds = 10   # polling cycle for aggregation
-    }
   }
 </pre>
 </code>
