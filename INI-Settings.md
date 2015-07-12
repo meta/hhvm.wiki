@@ -433,8 +433,7 @@ The translation cache stores the JIT'd code. It's split into several sections de
 | hhvm.xbox.server_info.request_init_function | | |
 | hhvm.xbox.server_info.thread_count | | |
 | hhvm.xbox.server_info.warmup_document | | |
-| hhvm.xenon.force_always_on | Gather PHP and async stacks at every function enter/exit. This will
-  gather potentially large amounts of data and is mostly useful for small script debugging. | _False_ |
+| hhvm.xenon.force_always_on | Gather PHP and async stacks at every function enter/exit. This will gather potentially large amounts of data and is mostly useful for small script debugging. | _False_ |
 | hhvm.xenon.period | Configure Xenon to gather PHP and async stacks every this many seconds. | _0.0_ |
 | hhvm.zend_executable | | |
 | pid | PID file path | |
