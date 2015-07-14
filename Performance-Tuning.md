@@ -14,16 +14,16 @@ Since it's made a bunch of assumptions about what code exists, `eval` and `creat
 
 ## Easy Way
 
-As of HHVM 3.8, we provide a shell script to make this easy. To enable RepoAuthoritative mode use the `hhvm-repo-auth` script provided with our Debian and Ubuntu packages. Give it the `enable` command, followed by the path to your project's source code root -- probably `/var/www` or `/usr/share/nginx/html`. It will compile the repo, change the relevant HHVM configuration, and restart HHVM all automatically. (Since it changes HHVM configuration, you will probably need to be root to run it.) An example invocation might look like:
+As of HHVM 3.8, we provide a shell script to make this easy. To enable RepoAuthoritative mode use the `hhvm-repo-mode` script provided with our Debian and Ubuntu packages. Give it the `enable` command, followed by the path to your project's source code root -- probably `/var/www` or `/usr/share/nginx/html`. It will compile the repo, change the relevant HHVM configuration, and restart HHVM all automatically. (Since it changes HHVM configuration, you will probably need to be root to run it.) An example invocation might look like:
 
 ```
-sudo hhvm-repo-auth enable /var/www
+sudo hhvm-repo-mode enable /var/www
 ```
 
 To disable:
 
 ```
-sudo hhvm-repo-auth disable
+sudo hhvm-repo-mode disable
 ```
 
 ## Manual Way
