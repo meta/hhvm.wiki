@@ -19,7 +19,7 @@ These distributions were previously supported, and are still receiving updates t
 * [Prebuilt Packages on Ubuntu 13.10](Prebuilt Packages on Ubuntu 13.10)
 * [Amazon Linux](Amazon Linux)
 * [Prebuilt Packages on Arch Linux](Prebuilt Packages on Arch Linux)
-* [Ulyaoth Repository](Prebuilt Ulyaoth Repository) **WARNING** incorrect version numbers: https://github.com/sbagmeijer/ulyaoth/issues/4
+* [Ulyaoth Repository](Prebuilt Ulyaoth Repository) (version numbering is fixed)
 
 ### Prebuilt VMs
 
