@@ -24,7 +24,7 @@ sudo apt-get install autoconf automake binutils-dev build-essential cmake g++ ga
 ```sh
 git clone git://github.com/facebook/hhvm.git --depth=1
 cd hhvm
-git submodule update --init --recursive
+git submodule update --init --recursive --depth=1
 ```
 
 ### Building HHVM
