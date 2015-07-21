@@ -4,7 +4,7 @@
 
 __Note__: You must have the 64Bit version of Cygwin to be able to build HHVM.
 
-__Note__: `make -j 4` command throughout the guide assumes that you have 4 CPU cores in your computer, if that's not the case. Please replace 4 with the number of CPU Cores in your Computer.
+__Note__: `make -j 4` command throughout the guide assumes that you have 4 CPU cores in your computer. If that's not the case, please replace 4 with the number of CPU Cores in your Computer.
 
 It's advised to do a fresh install of Cygwin to avoid any conflicts and problems. Cygwin install instructions can be found on it's [offical website](https://cygwin.com/install.html)
 
