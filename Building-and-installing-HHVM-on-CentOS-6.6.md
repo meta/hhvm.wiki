@@ -374,7 +374,7 @@ HipHop VM 3.8.0-dev (rel)
 
 | Dependency        | Version         | Installation Type  |  Needed For  |  Links        |
 | ----------------- |:---------------:| :-----------------:|:------------:|:-------------:|
-| GCC (GNU Compiler Collection)    | 4.9.2 | From Source | HHVM | [Main Doc](https://gcc.gnu.org/) / [Manuals](https://gcc.gnu.org/onlinedocs/4.9.2/) / [Prerequesites](https://gcc.gnu.org/install/prerequisites.html) |
+| GCC (GNU Compiler Collection)    | 4.9.2 | From Source | HHVM | [Main Doc](https://gcc.gnu.org/) / [Manuals](https://gcc.gnu.org/onlinedocs/4.9.2/) / [Prerequisites](https://gcc.gnu.org/install/prerequisites.html) |
 | git    | /// | RPM | HHVM | /// |
 | svn    | /// | RPM | HHVM | /// |
 | autoconf    | /// | RPM | HHVM | /// |
