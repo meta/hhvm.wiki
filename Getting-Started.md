@@ -24,7 +24,9 @@ Each of the individual pages lists several packages you could install; `sudo apt
 
 If your Linux version cannot install directly, be sure to add key and repository and try again
 `wget -O - http://dl.hhvm.com/conf/hhvm.gpg.key | apt-key add -`
+
 `echo deb http://dl.hhvm.com/ubuntu trusty main | sudo tee /etc/apt/sources.list.d/hhvm.list`
+
 `sudo apt-get update`
 
 Installing HHVM will start it up now, but it won't be configured to start at next boot. `sudo update-rc.d hhvm defaults` will set that up.
