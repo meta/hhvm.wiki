@@ -22,6 +22,11 @@ Refer to [our directions on installing a prebuilt package](https://github.com/fa
 
 Each of the individual pages lists several packages you could install; `sudo apt-get install hhvm` is almost certainly the one you want. (The others are for bleeding-edge nightly releases, or for debugging HHVM itself.)
 
+If your Linux version cannot install directly, be sure to add key and repository and try again
+`wget -O - http://dl.hhvm.com/conf/hhvm.gpg.key | apt-key add -`
+`echo deb http://dl.hhvm.com/ubuntu trusty main | sudo tee /etc/apt/sources.list.d/hhvm.list`
+`sudo apt-get update`
+
 Installing HHVM will start it up now, but it won't be configured to start at next boot. `sudo update-rc.d hhvm defaults` will set that up.
 
 # Configure nginx to talk to HHVM
