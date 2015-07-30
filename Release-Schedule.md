@@ -2,7 +2,10 @@ Our release cadence tries for every 8 weeks on Fridays. The branch for a particu
 
 # Dates
 
-* 3.9.0 -- August 14th 2015 (cut on August 3 2015)
+* 3.9.0 -- August 14th 2015 (cut on August 3rd 2015)
+* 3.10.0 -- October 9th 2015 (cut on September 28th 2015)
+* 3.11.0 -- December 4th 2015 (cut on November 23rd 2015)
+* 3.12.0 -- January 29th 2016 (cut on January 18 2016)
 
 # Previous Releases
 
