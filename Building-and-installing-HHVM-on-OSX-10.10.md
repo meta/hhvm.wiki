@@ -39,8 +39,6 @@ brew install llvm36 --with-clang --rtti --with-libcxx
 
 ```sh
 git clone --recursive git://github.com/facebook/hhvm.git
-cd hhvm
-git submodule update --init --recursive
 ```
 
 ### Build HHVM
