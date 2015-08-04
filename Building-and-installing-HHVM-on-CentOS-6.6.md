@@ -94,7 +94,7 @@ sudo ln -s -f /usr/lib64/libstdc++.so.6.0.20 /usr/lib64/libstdc++.so.6
 ## 2. Install Dependencies
 
 ````
-sudo yum install -y -q git svn autoconf automake libtool patch memcached cmake wget mysql-devel mysql-server pcre-devel gd-devel libxml2-devel expat-devel libicu-devel bzip2-devel oniguruma-devel openldap-devel readline-devel libc-client-devel libcap-devel binutils-devel pam-devel elfutils-libelf-devel libxslt-devel libevent-devel libcurl-devel libmcrypt-devel tbb-devel ncurses-devel python-devel gperf
+sudo yum install -y -q git svn autoconf automake libtool patch memcached cmake wget mysql-devel mysql-server pcre-devel gd-devel libxml2-devel expat-devel libicu-devel bzip2-devel oniguruma-devel openldap-devel readline-devel libc-client-devel libcap-devel binutils-devel pam-devel elfutils-libelf-devel libxslt-devel libevent-devel libcurl-devel libmcrypt-devel tbb-devel ncurses-devel python-devel gperf gmp-devel
 ````
 
 ## 3. Get HHVM
@@ -312,7 +312,7 @@ mkdir ImageMagick-current && tar -zxvf ImageMagick-current.tar.gz  -C /tmp/Image
     cd ImageMagick-current
 
 sudo mkdir -p /usr/local/imageMagick
-./configure --prefix=/usr/local/imageMagick/
+./configure
 make
 sudo make install
 ````
