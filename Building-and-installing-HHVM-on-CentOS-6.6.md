@@ -1,3 +1,7 @@
+## Note
+
+The following has been tested a few times and is working great afaik, if issues, feel free to let me know @Sydney_o9
+
 ## Plan
 
 1. [Install GCC Version 4.9.2](#1-install-gcc-version-492)
@@ -97,6 +101,11 @@ sudo ln -s -f /usr/lib64/libstdc++.so.6.0.20 /usr/lib64/libstdc++.so.6
 sudo yum install -y -q git svn autoconf automake libtool patch memcached cmake wget mysql-devel mysql-server pcre-devel gd-devel libxml2-devel expat-devel libicu-devel bzip2-devel oniguruma-devel openldap-devel readline-devel libc-client-devel libcap-devel binutils-devel pam-devel elfutils-libelf-devel libxslt-devel libevent-devel libcurl-devel libmcrypt-devel tbb-devel ncurses-devel python-devel gperf gmp-devel
 ````
 
+# Install Newer version of libcurl (Needed recent version for HHVM to compile properly - see [here](https://github.com/facebook/hhvm/issues/5850))
+````
+rpm -Uvh http://www.city-fan.org/ftp/contrib/yum-repo/city-fan.org-release-1-13.rhel6.noarch.rpm
+yum install -y libcurl
+````
 ## 3. Get HHVM
 
 ````
