@@ -1,6 +1,6 @@
 ## Note
 
-The following has been tested a few times and is working great afaik, if issues, feel free to let me know @Sydney_o9
+The following has been tested a few times and is working great afaik, if issues, feel free to tag @Sydney_o9 in the issue
 
 ## Plan
 
