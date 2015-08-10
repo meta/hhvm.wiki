@@ -1,8 +1,8 @@
 #### HHVM 3.6, based on Hop5 specs.
 
-In the latest versions of the HHVM fastlz package is prerequisite. Enable epel.repo and run:
+The latest version of HHVM requires the fastlz package from the EPEL repository. Enable EPEL:
 ```
-yum install fastlz
+yum install epel-release
 ```
 
 Then:
