@@ -6,7 +6,7 @@ You may want to also look into [tuning HHVM itself](https://github.com/facebook/
 
 HHVM natively supports [the xhprof extension](http://php.net/manual/en/book.xhprof.php). This is good for producing parent-child pairs of function calls. The data collected are inclusive wall and CPU times. There are [some libraries available](https://github.com/phacility/xhprof) for manipulating this data.
 
-Although the earliest and least fancy of tools in Facebook's historical performance tuning story, this got us an extremely long way. We'd record 1:N requests, throw them into a DB, and have offline scripts (similar to those provided in the library above) aggregate those into 10m rollups per endpoint, then aggregate those into 1h rollups, 1d rollups, etc. It's not in wide use at FB to this day only since it's notion of "function call" doesn't deal well with Hack's async functions.
+Although the earliest and least fancy of tools in Facebook's historical performance tuning story, this got us an extremely long way. We'd record 1:N requests, throw them into a DB, and have offline scripts (similar to those provided in the library above) aggregate those into 10m rollups per endpoint, then aggregate those into 1h rollups, 1d rollups, etc. It's not in wide use at FB to this day only since its notion of "function call" doesn't deal well with Hack's async functions.
 
 # Strobelight
 
