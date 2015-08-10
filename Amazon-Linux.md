@@ -1,4 +1,4 @@
-*** These instructions (and Hop5/RHEL/Centos) are provided by the community, and not supported by the HHVM team. ***
+**These instructions (and Hop5/RHEL/Centos) are provided by the community, and not supported by the HHVM team.**
 
 #### HHVM 3.6, based on Hop5 specs.
 
