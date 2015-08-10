@@ -1,3 +1,5 @@
+*** These instructions (and Hop5/RHEL/Centos) are provided by the community, and not supported by the HHVM team. ***
+
 #### HHVM 3.6, based on Hop5 specs.
 
 The latest version of HHVM requires the fastlz package from the EPEL repository. Enable EPEL:
