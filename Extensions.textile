@@ -2,19 +2,23 @@ HHVM supports several core PHP extensions, with more being developed. Some are i
 
 h2. Integrated Extensions
 
-Calling the @get_loaded_extensions()@ function from @HHVM/3.4.0-dev+2014.10.08@ has the following result:
+Calling the @get_loaded_extensions()@ function from @HHVM Version 3.8.1@ has the following result:
+
 
 * apache
 * apc
 * array
 * asio
+* async_mysql
 * bcmath
 * bz2
+* collections
 * ctype
 * curl
 * date
 * debugger
 * dom
+* domdocument
 * enum
 * exif
 * fb
@@ -24,13 +28,16 @@ Calling the @get_loaded_extensions()@ function from @HHVM/3.4.0-dev+2014.10.08@ 
 * gmp
 * hash
 * hh
+* hh_client
 * hhvm.debugger
 * hhvm.ini
+* hosthealthmonitor
 * hotprofiler
 * iconv
 * idn
 * imagick
 * imap
+* intervaltimer
 * intl
 * json
 * ldap
@@ -38,6 +45,7 @@ Calling the @get_loaded_extensions()@ function from @HHVM/3.4.0-dev+2014.10.08@ 
 * mail
 * mailparse
 * mbstring
+* mcrouter
 * mcrypt
 * memcache
 * memcached
@@ -47,7 +55,7 @@ Calling the @get_loaded_extensions()@ function from @HHVM/3.4.0-dev+2014.10.08@ 
 * openssl
 * pcntl
 * pcre
-* PDO
+* pdo
 * pdo_mysql
 * pdo_sqlite
 * phar
@@ -60,9 +68,11 @@ Calling the @get_loaded_extensions()@ function from @HHVM/3.4.0-dev+2014.10.08@ 
 * SimpleXML
 * soap
 * sockets
-* SPL
+* spl
 * sqlite3
 * standard
+* stream
+* string
 * sysvmsg
 * sysvsem
 * sysvshm
@@ -71,7 +81,6 @@ Calling the @get_loaded_extensions()@ function from @HHVM/3.4.0-dev+2014.10.08@ 
 * tokenizer
 * url
 * wddx
-* xdebug-not-done
 * xenon
 * xhprof
 * xml
