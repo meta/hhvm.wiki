@@ -79,7 +79,7 @@ Calling the @get_loaded_extensions()@ function from @HHVM/3.4.0-dev+2014.10.08@ 
 * xmlwriter
 * xsl
 * zip
-* zli
+* zlib
 
 h2. Externally-provided Extensions
 
