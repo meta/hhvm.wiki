@@ -26,7 +26,7 @@ Install a package that is not ([yet](https://github.com/Homebrew/homebrew/pull/4
 
 ```sh
 brew install \
-  https://raw.githubusercontent.com/jwatzman/homebrew/be41280f02738f2341f2f9818114e542c6c6d4b6/Library/Formula/elftoolchain.rb
+https://raw.githubusercontent.com/jwatzman/homebrew/dwarfutils/Library/Formula/dwarfutils.rb
 ```
 
 ### Get HHVM
@@ -62,8 +62,8 @@ cmake . \
     -DJEMALLOC_LIB=$(brew --prefix jemalloc)/lib/libjemalloc.dylib \
     -DLIBINTL_LIBRARIES=$(brew --prefix gettext)/lib/libintl.dylib \
     -DLIBINTL_INCLUDE_DIR=$(brew --prefix gettext)/include \
-    -DLIBDWARF_LIBRARIES=$(brew --prefix elftoolchain)/lib/libdwarf.3.dylib \
-    -DLIBDWARF_INCLUDE_DIRS=$(brew --prefix elftoolchain)/include \
+    -DLIBDWARF_LIBRARIES=$(brew --prefix dwarfutils)/lib/libdwarf.a \
+    -DLIBDWARF_INCLUDE_DIRS=$(brew --prefix dwarfutils)/include \
     -DLIBMAGICKWAND_INCLUDE_DIRS=$(brew --prefix imagemagick)/include/ImageMagick-6 \
     -DLIBMAGICKWAND_LIBRARIES=$(brew --prefix imagemagick)/lib/libMagickWand-6.Q16.dylib \
     -DFREETYPE_INCLUDE_DIRS=$(brew --prefix freetype)/include/freetype2 \
