@@ -15,7 +15,7 @@ brew install llvm --with-clang --with-rtti
 ### Install dependencies
 
 ```sh
-brew install freetype gettext cmake28 libtool mcrypt oniguruma  \
+brew install freetype gettext cmake libtool mcrypt oniguruma  \
              autoconf libelf readline automake md5sha1sum \
              gd icu4c libmemcached pkg-config tbb imagemagick \
              libevent sqlite openssl glog boost \
