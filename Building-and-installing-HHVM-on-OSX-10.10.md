@@ -22,11 +22,11 @@ brew install freetype gettext cmake libtool mcrypt oniguruma  \
              gawk jemalloc ocaml gmp
 ```
 
-Install a package that is not ([yet](https://github.com/Homebrew/homebrew/pull/42829)) part of homebrew:
+Install a package that is not ([yet](https://github.com/Homebrew/homebrew/pull/42869)) part of homebrew:
 
 ```sh
 brew install \
-https://raw.githubusercontent.com/jwatzman/homebrew/dwarfutils/Library/Formula/dwarfutils.rb
+  https://raw.githubusercontent.com/jwatzman/homebrew/dwarfutils/Library/Formula/dwarfutils.rb
 ```
 
 ### Get HHVM
