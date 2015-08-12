@@ -65,7 +65,7 @@ The translation cache stores the JIT'd code. It's split into several sections de
 
 | INI Setting | Documentation | Default |
 |-------------|---------------|---------|
-| hhvm.jit | Enables the JIT | _False_ on OSX and Windows, _True_ elsewhere |
+| hhvm.jit | Enables the JIT | _False_ on Windows, _True_ elsewhere |
 | hhvm.jit_always_interp_one | | |
 | hhvm.jit_disabled_by_hphpd | | |
 | hhvm.jit_enable_rename_function | | |
