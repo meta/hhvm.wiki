@@ -15,11 +15,11 @@ brew install llvm --with-clang --with-rtti
 ### Install dependencies
 
 ```sh
-brew install freetype gettext cmake libtool mcrypt oniguruma  \
+brew install freetype gettext cmake28 libtool mcrypt oniguruma  \
              autoconf libelf readline automake md5sha1sum \
              gd icu4c libmemcached pkg-config tbb imagemagick \
              libevent sqlite openssl glog boost \
-             gawk jemalloc
+             gawk jemalloc ocaml gmp
 ```
 
 Install a package that is not ([yet](https://github.com/Homebrew/homebrew/pull/42829)) part of homebrew:
