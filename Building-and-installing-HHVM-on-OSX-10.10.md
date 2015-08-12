@@ -4,35 +4,29 @@ The information here is for posterity and experimentation purposes. This is almo
 
 ## Homebrew: Install by hand
 
-### Tap additional repositories
+### Install compiler
+
+The only supported compiler for HHVM on OS X right now is clang, and the version Apple ships is too old.
 
 ```sh
-brew tap homebrew/versions
+brew install llvm --with-clang --with-rtti
 ```
 
 ### Install dependencies
 
 ```sh
-brew install freetype gettext cmake git libtool mcrypt oniguruma re2c  \
-             autoconf libelf readline automake pcre md5sha1sum \
-             gd icu4c libmemcached pkg-config tbb imagemagick binutils \
-             curl imap-uw libxslt libevent sqlite openssl glog boost   \
-             coreutils homebrew/dupes/openldap gawk findutils
+brew install freetype gettext cmake libtool mcrypt oniguruma  \
+             autoconf libelf readline automake md5sha1sum \
+             gd icu4c libmemcached pkg-config tbb imagemagick \
+             libevent sqlite openssl glog boost \
+             gawk jemalloc
 ```
 
-Install some packages that are not (yet) part of homebrew:
+Install a package that is not ([yet](https://github.com/Homebrew/homebrew/pull/42829)) part of homebrew:
 
 ```sh
 brew install \
-  https://gist.githubusercontent.com/slbmeh/9059260/raw/1cbf0f6f5639b4a066395bedb702cdd6bd895d15/libdwarf.rb \
-  https://gist.githubusercontent.com/sgolemon/8fdc7e2afcd73a960b9c/raw/1211e21151ed3443dbc027e5383fb49e9eb1ab91/jemallocfb.rb \
-  https://gist.githubusercontent.com/danslo/7bfa0b8a33271ce0089d/raw/72dbc13c0608ac558520441e194f64630e97e213/binutilsfb.rb
-```
-
-Get a more recent copy of clang because the one that ships with OSX doesn't support thread_local.
-
-```sh
-brew install llvm36 --with-clang --rtti --with-libcxx
+  https://raw.githubusercontent.com/jwatzman/homebrew/be41280f02738f2341f2f9818114e542c6c6d4b6/Library/Formula/elftoolchain.rb
 ```
 
 ### Get HHVM
@@ -46,12 +40,11 @@ git clone --recursive git://github.com/facebook/hhvm.git
 ```sh
 cd hhvm
 cmake . \
-    -DCMAKE_CXX_COMPILER=$(brew --prefix llvm36)/bin/clang++-3.6 \
-    -DCMAKE_C_COMPILER=$(brew --prefix llvm36)/bin/clang-3.6 \
-    -DCMAKE_ASM_COMPILER=$(brew --prefix llvm36)/bin/clang-3.6 \
-    -DLIBIBERTY_LIB=$(brew --prefix binutilsfb)/lib/x86_64/libiberty.a \
-    -DCMAKE_INCLUDE_PATH="/usr/local/include:/usr/include" \
-    -DCMAKE_LIBRARY_PATH="/usr/local/lib:/usr/lib" \
+    -DCMAKE_CXX_COMPILER=$(brew --prefix llvm)/bin/clang++ \
+    -DCMAKE_C_COMPILER=$(brew --prefix llvm)/bin/clang \
+    -DCMAKE_ASM_COMPILER=$(brew --prefix llvm)/bin/clang \
+    -DCMAKE_C_FLAGS="-I$(brew --prefix readline)/include -L$(brew --prefix readline)/lib" \
+    -DCMAKE_CXX_FLAGS="-I$(brew --prefix readline)/include -L$(brew --prefix readline)/lib" \
     -DENABLE_MCROUTER=OFF \
     -DENABLE_EXTENSION_MCROUTER=OFF \
     -DMYSQL_UNIX_SOCK_ADDR=/tmp/mysql.sock \
@@ -63,22 +56,19 @@ cmake . \
     -DICU_DATA_LIBRARY=$(brew --prefix icu4c)/lib/libicudata.dylib \
     -DREADLINE_INCLUDE_DIR=$(brew --prefix readline)/include \
     -DREADLINE_LIBRARY=$(brew --prefix readline)/lib/libreadline.dylib \
-    -DCURL_INCLUDE_DIR=$(brew --prefix curl)/include \
-    -DCURL_LIBRARY=$(brew --prefix curl)/lib/libcurl.dylib \
     -DBOOST_INCLUDEDIR=$(brew --prefix boost)/include \
     -DBOOST_LIBRARYDIR=$(brew --prefix boost)/lib \
-    -DBoost_USE_STATIC_LIBS=ON \
-    -DJEMALLOC_INCLUDE_DIR=$(brew --prefix jemallocfb)/include \
-    -DJEMALLOC_LIB=$(brew --prefix jemallocfb)/lib/libjemalloc.dylib \
+    -DJEMALLOC_INCLUDE_DIR=$(brew --prefix jemalloc)/include \
+    -DJEMALLOC_LIB=$(brew --prefix jemalloc)/lib/libjemalloc.dylib \
     -DLIBINTL_LIBRARIES=$(brew --prefix gettext)/lib/libintl.dylib \
     -DLIBINTL_INCLUDE_DIR=$(brew --prefix gettext)/include \
-    -DLIBDWARF_LIBRARIES=$(brew --prefix libdwarf)/lib/libdwarf.3.dylib \
-    -DLIBDWARF_INCLUDE_DIRS=$(brew --prefix libdwarf)/include \
+    -DLIBDWARF_LIBRARIES=$(brew --prefix elftoolchain)/lib/libdwarf.3.dylib \
+    -DLIBDWARF_INCLUDE_DIRS=$(brew --prefix elftoolchain)/include \
     -DLIBMAGICKWAND_INCLUDE_DIRS=$(brew --prefix imagemagick)/include/ImageMagick-6 \
     -DLIBMAGICKWAND_LIBRARIES=$(brew --prefix imagemagick)/lib/libMagickWand-6.Q16.dylib \
     -DFREETYPE_INCLUDE_DIRS=$(brew --prefix freetype)/include/freetype2 \
     -DFREETYPE_LIBRARIES=$(brew --prefix freetype)/lib/libfreetype.dylib \
-    -DLIBMEMCACHED_LIBRARY=$(brew --prefix libmemcached)/lib \
+    -DLIBMEMCACHED_LIBRARY=$(brew --prefix libmemcached)/lib/libmemcached.dylib \
     -DLIBMEMCACHED_INCLUDE_DIR=$(brew --prefix libmemcached)/include \
     -DLIBELF_LIBRARIES=$(brew --prefix libelf)/lib/libelf.a \
     -DLIBELF_INCLUDE_DIRS=$(brew --prefix libelf)/include/libelf \
@@ -87,22 +77,17 @@ cmake . \
     -DOPENSSL_SSL_LIBRARY=$(brew --prefix openssl)/lib/libssl.dylib \
     -DOPENSSL_INCLUDE_DIR=$(brew --prefix openssl)/include \
     -DOPENSSL_CRYPTO_LIBRARY=$(brew --prefix openssl)/lib/libcrypto.dylib \
-    -DPCRE_LIBRARY=$(brew --prefix pcre)/lib \
-    -DPCRE_INCLUDE_DIR=$(brew --prefix pcre)/include \
     -DTBB_INSTALL_DIR=$(brew --prefix tbb) \
     -DLIBSQLITE3_INCLUDE_DIR=$(brew --prefix sqlite)/include \
-    -DLIBSQLITE3_LIBRARY=$(brew --prefix sqlite)/lib/libsqlite3.0.dylib \
-    -DLDAP_INCLUDE_DIR=$(brew --prefix openldap)/include \
-    -DLDAP_LIBRARIES=$(brew --prefix openldap)/lib/libldap.dylib
+    -DLIBSQLITE3_LIBRARY=$(brew --prefix sqlite)/lib/libsqlite3.0.dylib
 make -j4 hhvm
 ```
 
 ### Run Tests
 
 ```sh
-brew install homebrew/php/php56
 cd hphp
-test/run test/quick
+./hhvm/hhvm test/run test/quick
 ```
 
 ## Macports: Install by Hand
