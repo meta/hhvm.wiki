@@ -113,6 +113,8 @@ The traffic for the surrounding `location` directive will be now routed to the H
 
 ### Admin Server in Nginx
 
+
+
 If you ran with `-vAdminServer.Port=9001` then something like this would work:
 
 ```
@@ -121,6 +123,23 @@ location ~ {
     include        fastcgi_params;
 }
 ```
+
+## Making it work with [Avuna](http://www.avuna.org/)
+
+Edit the configuration file at <your Avuna folder>/plugins/FCGI/plugin.cfg (or if your running many VHosts, you may have this specified elsewhere).
+
+```
+    php{
+        unix=true                        # Use UNIX sockets, if true, set sock file to ip, port is ignored.
+        ip=/var/run/hhvm/sock            # set to localhost or 127.0.0.1 for TCP
+        port=-1                          # port number for FCGI if not unix, 9000 by default.
+        mime-types=application/x-php     # comma delimited, default is .php files.
+    }
+```
+
+Also, make sure you set `enabled=true`.
+
+**Note:** Any autoconfiguration(say in Avuna Panel), will not work well with HHVM yet.
 
 ## Architecture
 
