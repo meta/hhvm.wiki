@@ -19,14 +19,7 @@ brew install freetype gettext cmake libtool mcrypt oniguruma  \
              autoconf libelf readline automake md5sha1sum \
              gd icu4c libmemcached pkg-config tbb imagemagick \
              libevent sqlite openssl glog boost \
-             gawk jemalloc objective-caml gmp
-```
-
-Install a package that is not ([yet](https://github.com/Homebrew/homebrew/pull/42869)) part of homebrew:
-
-```sh
-brew install \
-  https://raw.githubusercontent.com/jwatzman/homebrew/dwarfutils/Library/Formula/dwarfutils.rb
+             gawk jemalloc ocaml gmp dwarfutils
 ```
 
 ### Get HHVM
@@ -121,5 +114,5 @@ cmake \
 ### Run
 
 ```sh
-DYLD_FALLBACK_LIBRARY_PATH=/opt/local/lib ./hphp/hhvm/hhvm --version
+./hphp/hhvm/hhvm --version
 ```
