@@ -6,7 +6,7 @@ The information here is for posterity and experimentation purposes. This is almo
 
 ### Install compiler
 
-The only supported compiler for HHVM on OS X right now is clang, and the version Apple ships is too old.
+The only supported compiler for HHVM on OS X right now is clang, and the version Apple ships doesn't support TLS.
 
 ```sh
 brew install llvm --with-clang --with-rtti
