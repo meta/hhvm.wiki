@@ -78,10 +78,10 @@ sudo make install
 <kbd>5</kbd> Move Old GCC and Replace With New Version
 
 ````
-sudo mv /usr/bin/gcc  /usr/bin/gcc_old
+yum remove -y gcc gcc-c++ cpp
+
 sudo mv /usr/bin/g++  /usr/bin/g++_old
 sudo mv /usr/bin/c++ /usr/bin/c++_old
-sudo mv /usr/bin/cpp /usr/bin/cpp_old
 
 sudo ln -s -f /usr/local/gcc/bin/gcc  /usr/bin/gcc
 sudo ln -s -f /usr/local/gcc/bin/g++  /usr/bin/g++
