@@ -98,8 +98,17 @@ sudo ln -s -f /usr/lib64/libstdc++.so.6.0.20 /usr/lib64/libstdc++.so.6
 ## 2. Install Dependencies
 
 ````
-sudo yum install -y -q git svn autoconf automake libtool patch memcached cmake wget mysql-devel mysql-server pcre-devel gd-devel libxml2-devel expat-devel libicu-devel bzip2-devel oniguruma-devel openldap-devel readline-devel libc-client-devel libcap-devel binutils-devel pam-devel elfutils-libelf-devel libxslt-devel libevent-devel libcurl-devel libmcrypt-devel tbb-devel ncurses-devel python-devel gperf gmp-devel
+sudo yum install -y -q git svn autoconf automake patch memcached cmake wget mysql-devel mysql-server pcre-devel gd-devel libxml2-devel expat-devel libicu-devel bzip2-devel oniguruma-devel openldap-devel readline-devel libc-client-devel libcap-devel binutils-devel pam-devel elfutils-libelf-devel libxslt-devel libevent-devel libcurl-devel libmcrypt-devel tbb-devel ncurses-devel python-devel gperf gmp-devel
 ````
+
+# Install libtool
+cd /tmp && \
+    wget http://ftpmirror.gnu.org/libtool/libtool-2.4.6.tar.gz -O libtool-current.tar.gz > /dev/null 2>&1
+
+mkdir libtool-current && tar -zxvf libtool-current.tar.gz  -C /tmp/libtool-current --strip-components=1 > /dev/null 2>&1 && \
+    cd libtool-current
+
+./configure && make && sudo make install
 
 # Install Newer version of libcurl (Needed recent version for HHVM to compile properly - see [here](https://github.com/facebook/hhvm/issues/5850))
 ````
