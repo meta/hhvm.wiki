@@ -9,21 +9,18 @@ Our release cadence tries for every 8 weeks on Fridays. The branch for a particu
 
 # Previous Releases
 
-Version | Cut Date | Expected Release Date | Actual Release Date
-------------|--------------|---------------|------------
-3.9.0 | August 3rd 2015 | August 14th 2015 | -
-[3.8.0](http://hhvm.com/blog/9803/hhvm-3-8-0) | June 22 2015 (originally June 8th) | July 6th 2015 (originally June 19th) | July 13th 2015
-[3.7.0](http://hhvm.com/blog/9059/hhvm-3-7-0) | April 13th 2015 | April 24th 2015 | April 27th 2015
-[3.6.0](http://hhvm.com/blog/8849/hhvm-3-6-0) | February 16th 2015 | February 27th 2015 | March 11th 2015
-[3.5.0](http://hhvm.com/blog/7637/hhvm-3-5-0) | - | - | January 16th 2015
-[3.4.0](http://hhvm.com/blog/6899/hhvm-3-4-0) | - | - | November 14th 2014
-[3.3.0](http://hhvm.com/blog/6239/hhvm-3-3-0) | September 1st 2014 | September 12th 2014 | September 19th 2014
-[3.2.0](http://hhvm.com/blog/5609/hhvm-3-2-0) | July 7th 2014 | July 17th 2014 | July 17th 2014
-[3.1.0](http://hhvm.com/blog/5195/hhvm-3-1-0) | May 12th 2014 | May 22nd 2014 | May 29th 2014
-[3.0.0](http://hhvm.com/blog/4349/hhvm-3-0-0) | March 17th 2014 | March 27th 2014 | March 27th 2014
-[2.4.0](http://hhvm.com/blog/3287/hhvm-2-4-0) | January 20th 2014 | January 30th 2014 | February 1st 2014
-[2.3.0](http://hhvm.com/blog/2393/hhvm-2-3-0-and-travis-ci) | - | - | December 13th 2013
-[2.2.0](http://hhvm.com/blog/1301/hhvm-2-2-0) | - | - | October 17th 2013 
+* [3.8.0](http://hhvm.com/blog/9803/hhvm-3-8-0) July 13 2015
+* [3.7.0](http://hhvm.com/blog/9059/hhvm-3-7-0) April 27 2015
+* [3.6.0](http://hhvm.com/blog/8849/hhvm-3-6-0) March 11 2015
+* [3.5.0](http://hhvm.com/blog/7637/hhvm-3-5-0) January 16 2015
+* [3.4.0](http://hhvm.com/blog/6899/hhvm-3-4-0) November 14th 2014
+* [3.3.0](http://hhvm.com/blog/6239/hhvm-3-3-0) September 19th 2014
+* [3.2.0](http://hhvm.com/blog/5609/hhvm-3-2-0) July 17th 2014
+* [3.1.0](http://hhvm.com/blog/5195/hhvm-3-1-0) May 29th 2014
+* [3.0.0](http://hhvm.com/blog/4349/hhvm-3-0-0) March 27th 2014
+* [2.4.0](http://hhvm.com/blog/3287/hhvm-2-4-0) February 1st 2014
+* [2.3.0](http://hhvm.com/blog/2393/hhvm-2-3-0-and-travis-ci) December 13th 2013
+* [2.2.0](http://hhvm.com/blog/1301/hhvm-2-2-0) October 17th 2013 
 
 ## Why?
 
