@@ -8,7 +8,7 @@ Our release cadence tries for every 8 weeks on Fridays. The branch for a particu
 
 # Previous Releases
 
-* [3.9.0](http://hhvm.com/blog/9995/hhvm-3-9-0) -- August 18 2015
+* [3.9.0](http://hhvm.com/blog/9995/hhvm-3-9-0) August 18 2015
 * [3.8.0](http://hhvm.com/blog/9803/hhvm-3-8-0) July 13 2015
 * [3.7.0](http://hhvm.com/blog/9059/hhvm-3-7-0) April 27 2015
 * [3.6.0](http://hhvm.com/blog/8849/hhvm-3-6-0) March 11 2015
