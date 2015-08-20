@@ -8,6 +8,7 @@
 # Others
 * [Box](http://tech.blog.box.com/2014/11/box-on-hhvm/)
 * [Dasteck Chemicals](http://www.dasteck.com/)
+* [Dyne](https://www.dyne.com/)
 * [easyEMPLOYER](http://easyemployer.com)
 * [etailer Solutions GmbH](http://www.etailer.de)
 * [Escalate.eu](http://escalate.eu/)
