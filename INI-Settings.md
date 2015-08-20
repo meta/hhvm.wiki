@@ -395,6 +395,7 @@ The translation cache stores the JIT'd code. It's split into several sections de
 | hhvm.source_root | | |
 | hhvm.spin_on_crash | | |
 | hhvm.stack_args | | |
+| hhvm.static_file.extensions[ ] | Map of filename extensions to content types for use by the proxygen server | see [runtime-option.cpp](https://github.com/facebook/hhvm/blob/master/hphp/runtime/base/runtime-option.cpp#L1442-L1453) for defaults |
 | hhvm.stats.enable | | |
 | hhvm.stats.apc | | |
 | hhvm.stats.enable_hot_profiler | | |
