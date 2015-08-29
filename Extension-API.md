@@ -24,8 +24,8 @@ function finfo_buffer(resource $finfo,
 
 These are HNI stubs.  The `<<__Native>>` attribute tells the compiler that rather than looking for a block of PHP code to be compiled, it should look for a symbol being exported by the C++ runtime named "finfo_buffer".  Inside ext_fileinfo.cpp, we see the function being registered within `moduleInit()` as `HHVM_FE(finfo_buffer);`.  We also see the mini-systemlib being loaded with `loadSystemlib();`.
 
-```php
-class fileinfoExtension : public Extension {
+```cpp
+static class fileinfoExtension : public Extension {
  public:
   fileinfoExtension() : Extension("fileinfo") {}
   void moduleInit() override {
