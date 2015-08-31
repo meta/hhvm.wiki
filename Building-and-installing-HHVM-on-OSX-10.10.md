@@ -1,6 +1,15 @@
-# Important: Work in Progress - Check back later.
+# Important: Experimental
 
-The information here is for posterity and experimentation purposes. This is almost certainly not going to build right now, so don't get your hopes up.
+This is still fairly experimental. The tagged versions should build and are believed to work, but master still tends to break from time to time (but be fixed within a day or two).
+
+## Homebrew: Install with official formula
+
+```sh
+brew tap hhvm/hhvm
+brew install hhvm
+```
+
+And then wait a long time for it to compile since we don't provide bottles yet. (This will be anywhere from twenty minutes on a beefy Mac Pro to a couple of hours on a MacBook Air.)
 
 ## Homebrew: Install by hand
 
