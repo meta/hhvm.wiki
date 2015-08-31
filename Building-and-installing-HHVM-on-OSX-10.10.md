@@ -19,7 +19,7 @@ brew install freetype gettext cmake libtool mcrypt oniguruma  \
              autoconf libelf readline automake md5sha1sum \
              gd icu4c libmemcached pkg-config tbb imagemagick \
              libevent sqlite openssl glog boost \
-             gawk jemalloc ocaml gmp dwarfutils
+             gawk jemalloc ocaml gmp dwarfutils libzip
 ```
 
 ### Get HHVM
@@ -72,7 +72,10 @@ cmake . \
     -DOPENSSL_CRYPTO_LIBRARY=$(brew --prefix openssl)/lib/libcrypto.dylib \
     -DTBB_INSTALL_DIR=$(brew --prefix tbb) \
     -DLIBSQLITE3_INCLUDE_DIR=$(brew --prefix sqlite)/include \
-    -DLIBSQLITE3_LIBRARY=$(brew --prefix sqlite)/lib/libsqlite3.0.dylib
+    -DLIBSQLITE3_LIBRARY=$(brew --prefix sqlite)/lib/libsqlite3.0.dylib \
+    -DLIBZIP_INCLUDE_DIR_ZIP=$(brew --prefix libzip)/include \
+    -DLIBZIP_INCLUDE_DIR_ZIPCONF=$(brew --prefix libzip)/lib/libzip/include \
+    -DLIBZIP_LIBRARY=$(brew --prefix libzip)/lib/libzip.dylib
 make -j4 hhvm
 ```
 
