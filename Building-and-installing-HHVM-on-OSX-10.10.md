@@ -49,6 +49,7 @@ cmake . \
     -DCMAKE_CXX_FLAGS="-I$(brew --prefix readline)/include -L$(brew --prefix readline)/lib" \
     -DENABLE_MCROUTER=OFF \
     -DENABLE_EXTENSION_MCROUTER=OFF \
+    -DENABLE_EXTENSION_IMAP=OFF \
     -DMYSQL_UNIX_SOCK_ADDR=/tmp/mysql.sock \
     -DLIBEVENT_LIB=$(brew --prefix libevent)/lib/libevent.dylib \
     -DLIBEVENT_INCLUDE_DIR=$(brew --prefix libevent)/include \
