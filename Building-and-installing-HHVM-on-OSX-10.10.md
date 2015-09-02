@@ -27,7 +27,7 @@ brew install llvm --with-clang --with-rtti
 brew install freetype gettext cmake libtool mcrypt oniguruma  \
              autoconf libelf readline automake md5sha1sum \
              gd icu4c libmemcached pkg-config tbb imagemagick \
-             libevent sqlite openssl glog boost \
+             libevent sqlite openssl glog boost lz4 \
              gawk jemalloc ocaml gmp dwarfutils libzip
 ```
 
@@ -85,7 +85,9 @@ cmake . \
     -DLIBSQLITE3_LIBRARY=$(brew --prefix sqlite)/lib/libsqlite3.0.dylib \
     -DLIBZIP_INCLUDE_DIR_ZIP=$(brew --prefix libzip)/include \
     -DLIBZIP_INCLUDE_DIR_ZIPCONF=$(brew --prefix libzip)/lib/libzip/include \
-    -DLIBZIP_LIBRARY=$(brew --prefix libzip)/lib/libzip.dylib
+    -DLIBZIP_LIBRARY=$(brew --prefix libzip)/lib/libzip.dylib \
+    -DLZ4_INCLUDE_DIR=$(brew --prefix lz4)/include \
+    -DLZ4_LIBRARY=$(brew --prefix lz4)/lib/liblz4.dylib
 make -j4 hhvm
 ```
 
