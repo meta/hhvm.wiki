@@ -102,6 +102,7 @@ sudo yum install -y -q git svn autoconf automake patch memcached cmake wget mysq
 ````
 
 # Install libtool
+````
 cd /tmp && \
     wget http://ftpmirror.gnu.org/libtool/libtool-2.4.6.tar.gz -O libtool-current.tar.gz > /dev/null 2>&1
 
@@ -109,6 +110,7 @@ mkdir libtool-current && tar -zxvf libtool-current.tar.gz  -C /tmp/libtool-curre
     cd libtool-current
 
 ./configure && make && sudo make install
+````
 
 # Install Newer version of libcurl (Needed recent version for HHVM to compile properly - see [here](https://github.com/facebook/hhvm/issues/5850))
 ````
