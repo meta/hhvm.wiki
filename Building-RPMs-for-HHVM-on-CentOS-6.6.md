@@ -42,4 +42,4 @@ We will get the pre-requisite source packages from multiple sources including Ce
 * `yum localinstall $HHVM_RPM`
 
 ## Next Steps
-* Use `mockchain` from the [Fedora Mock](fedorahosted.org/mock/) package to build all these in a clean environment.
+* Use `mockchain` from the [Fedora Mock](http://fedorahosted.org/mock/) package to build all these in a clean environment.
