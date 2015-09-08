@@ -18,7 +18,7 @@ And then wait a long time for it to compile since [we don't provide bottles yet]
 The only supported compiler for HHVM on OS X right now is clang, and the version Apple ships doesn't support TLS.
 
 ```sh
-brew install llvm --with-clang --with-rtti
+brew install llvm --with-clang
 ```
 
 ### Install dependencies
@@ -27,7 +27,7 @@ brew install llvm --with-clang --with-rtti
 brew install freetype gettext cmake libtool mcrypt oniguruma  \
              autoconf libelf readline automake md5sha1sum \
              gd icu4c libmemcached pkg-config tbb imagemagick \
-             libevent sqlite openssl glog boost lz4 \
+             libevent sqlite openssl glog boost lz4 pcre \
              gawk jemalloc ocaml gmp dwarfutils libzip
 ```
 
@@ -87,7 +87,10 @@ cmake . \
     -DLIBZIP_INCLUDE_DIR_ZIPCONF=$(brew --prefix libzip)/lib/libzip/include \
     -DLIBZIP_LIBRARY=$(brew --prefix libzip)/lib/libzip.dylib \
     -DLZ4_INCLUDE_DIR=$(brew --prefix lz4)/include \
-    -DLZ4_LIBRARY=$(brew --prefix lz4)/lib/liblz4.dylib
+    -DLZ4_LIBRARY=$(brew --prefix lz4)/lib/liblz4.dylib \
+    -DPCRE_INCLUDE_DIR=$(brew --prefix pcre)/include \
+    -DPCRE_LIBRARY=$(brew --prefix pcre)/lib/libpcre.dylib \
+    -DSYSTEM_PCRE_HAS_JIT=1
 make -j4 hhvm
 ```
 
