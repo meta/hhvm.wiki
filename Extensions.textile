@@ -101,6 +101,7 @@ h2. Externally-provided Extensions
 * "ssdeep":https://github.com/treffynnon/hhvm-ssdeep
 * "uuid":https://github.com/vipsoft/hhvm-ext-uuid
 * "uv":https://github.com/chobie/hhvm-uv
+* "zmq":https://github.com/Orvid/php-zmq
 
 h2. Writing your own extensions
 
