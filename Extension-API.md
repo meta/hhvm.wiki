@@ -62,7 +62,7 @@ PHP Type | C++ Parameter Type | C++ Return Type | Comment
 
 In addition, a specific class type may be used (like a normal type hint), and `Object` arg/return types will apply as expected.  Nullable (?type) and Soft (@type) typehints may be used, however they will fall back to `Variant` representation in the implementation's signature.
 
-To pass an arg by reference, declare it in the PHP file as `mixed` type with an ampersand as usual (e.g. `mixed &$foo`) and use `VRefParam` as the internal type. See [API/References](http://github.com/facebook/hhvm/wiki/API/References) for more info on working with references.
+To pass an arg by reference, declare it in the PHP file as `mixed` type with an ampersand as usual (e.g. `mixed &$foo`) and use `VRefParam` as the internal type.
 
 ## Dynamically Loadable Objects
 
