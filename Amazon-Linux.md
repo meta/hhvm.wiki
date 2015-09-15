@@ -5,6 +5,7 @@
 The latest version of HHVM requires the fastlz package from the EPEL repository. Enable EPEL:
 ```
 yum install epel-release
+yum-config-manager --enable epel
 ```
 
 Then:
