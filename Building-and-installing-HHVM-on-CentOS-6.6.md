@@ -348,6 +348,7 @@ sudo git submodule update --init --recursive
 sudo cmake .
 sudo sed -i -e 's/$/..\/..\/..\/lib\/libmemcached.so/g' hphp/hhvm/CMakeFiles/hhvm.dir/link.txt
 sudo make
+sudo make install
 
 # Export HHVM Path for current session
 export PATH=/usr/local/hhvm/hphp/hhvm:$PATH
