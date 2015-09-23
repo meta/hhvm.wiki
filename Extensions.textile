@@ -95,7 +95,8 @@ h2. Externally-provided Extensions
 * "dbase":https://github.com/skyfms/hhvm-ext_dbase
 * "geoip":https://github.com/vipsoft/hhvm-ext-geoip
 * "msgpack":https://github.com/reeze/msgpack-hhvm
-* "mongofill":https://github.com/mongofill/mongofill-hhvm (mongodb)
+* "mongodb":http://github.com/mongodb-labs/mongo-hhvm-driver-prototype (Official MongoDB driver as HNI extension)
+* "mongofill":https://github.com/mongofill/mongofill-hhvm (Implementation of legacy MongoDB driver in pure PHP)
 * "pgsql":https://github.com/PocketRent/hhvm-pgsql
 * "shp":https://github.com/skyfms/hhvm-ext_shape
 * "ssdeep":https://github.com/treffynnon/hhvm-ssdeep
