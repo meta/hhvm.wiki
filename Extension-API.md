@@ -66,7 +66,7 @@ To pass an arg by reference, declare it in the PHP file as `mixed` type with an 
 
 ## Dynamically Loadable Objects
 
-In addition to built-in extensions, third-party developers may create an externally buildable DSO as is demonstrated by the [hhvm/example](http://github.com/hhvm/example) extension.  Here, you'll find a standalone mini-systemlib called `example.php` which performs the same introduction-to-the-compiler job as we saw in hash.php above.  The matching implementations can, as expected, be found in `example.cpp`.  The magic comes from `config.cmake` which instructs the build system on which files to build for which purpose.
+In addition to built-in extensions, third-party developers may create an externally buildable DSO as is demonstrated by the [hhvm/example](http://github.com/hhvm/example) extension.  Here, you'll find a standalone mini-systemlib called `example.php` which performs the same introduction-to-the-compiler job as we saw in hash.php above.  The matching implementations can, as expected, be found in `example.cpp`.  The magic comes from `config.cmake` which instructs the build system on which files to build for which purpose. Please note that `HHVM_DEFINE_EXTENSION` is **only** for use in builtin extensions. It will not work for a DSO.
 
 ```cmake
 HHVM_EXTENSION(example example.cpp)
