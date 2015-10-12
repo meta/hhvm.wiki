@@ -20,14 +20,7 @@ Running `sudo apt-get install nginx` will get a working-enough nginx install on 
 
 Refer to [our directions on installing a prebuilt package](https://github.com/facebook/hhvm/wiki/Prebuilt%20Packages%20for%20HHVM). You can build from source if you really want, but doing that doesn't include nice things like our init script or automatic updates via `apt-get`, and so isn't recommended until you get a basic install working and have a better feel for what you're doing.
 
-Each of the individual pages lists several packages you could install; `sudo apt-get install hhvm` is almost certainly the one you want. (The others are for bleeding-edge nightly releases, or for debugging HHVM itself.)
-
-If your Linux version cannot install directly, be sure to add key and repository and try again
-`wget -O - http://dl.hhvm.com/conf/hhvm.gpg.key | apt-key add -`
-
-`echo deb http://dl.hhvm.com/ubuntu trusty main | sudo tee /etc/apt/sources.list.d/hhvm.list`
-
-`sudo apt-get update`
+Each of the individual pages above directs you on how to install our apt-get repository. Once you do that, there are several HHVM variations you could install; `sudo apt-get install hhvm` is almost certainly the one you want. (The others are for bleeding-edge nightly releases, or for debugging HHVM itself.)
 
 Installing HHVM will start it up now, but it won't be configured to start at next boot. `sudo update-rc.d hhvm defaults` will set that up.
 
