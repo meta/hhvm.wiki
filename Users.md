@@ -16,6 +16,7 @@
 * [Hexagram - Native Advertising Exchange](https://hexagram.com/)
 * Hyves
 * [Miles By Motorcycle](http://miles-by-motorcycle.com/engineeringblog.html)
+* [Miraheze](https://miraheze.org)
 * [PlushForums](https://plushforums.com)
 * [SIAPKu](http://siapku.com)
 * [SkyFMS.com](http://SkyFMS.com)
