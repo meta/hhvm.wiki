@@ -17,7 +17,7 @@ lib{xslt,event,yaml,vpx,png,zip,icu,mcrypt,memcached,cap,dwarf}-devel \
 glog-devel oniguruma-devel ocaml gperf enca libjpeg-turbo-devel openssl-devel \
 make
 ```
-If you decided to use `clang` instead of `gcc/g++` stuffs, replace `gcc-c++` with `clang-devel` (of cource you can install both.) `clang` uses less memory and time to build hhvm.
+If you decided to use `clang` instead of `gcc/g++` stuffs, replace `gcc-c++` with `clang-devel` (of course you can install both.) `clang` uses less memory and time to build hhvm.
 
 CentOS 7.x uses mariadb as the default mysql compatible package, not oracle's MySQL product. 
 
