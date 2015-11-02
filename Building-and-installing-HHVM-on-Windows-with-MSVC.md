@@ -4,9 +4,11 @@
 First up, you need to have at least Visual Studio 2015. Anything prior will not support enough C++11 to be able to compile HHVM. 
 
 # Dependencies
-We will be compiling some of our dependencies ourselves, but we'll also be using a few precompiled binaries to save our own sanity (and time). We will not be compiling MySQL, or the async MySQL extension. This is primarily because of the time it takes to compile MySQL itself is even larger than the time to compile all of HHVM. 
+The first thing you'll need is all the dependencies. In the tagged release [here](https://github.com/Orvid/hhvm/releases/tag/v0.0.1) you want the deps.7z file. Extract this file into the root of your HHVM source tree, so that there is now a directory named `deps` next to `hphp` and `third-party`.
 
-We will also need msysgit, both to checkout HHVM, and to run portions of the build, because there are no plans to port the shell scripts to batch scripts, as the shell scripts run just fine under msysgit.
+We will also need msysgit, and will **need to launch CMake from the msysgit bash shell** so that it finds the tools correctly. This is needed because HHVM's build process requires running a few bash scripts.
 
+# Checking out HHVM and merging the required PRs
+There are quite a few changes required both upstream to some other repos, and to HHVM itself in order to build under MSVC. Although work is being done to get all the required changes merged in, it's a long process.
 
-More to come when I'm not half asleep.
+TODO: Put together a list of the PRs that need to be merged where to compile successfully.
