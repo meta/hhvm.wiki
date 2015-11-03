@@ -4,8 +4,11 @@
 * #5 [Baidu](http://www.baidu.com)
 * #7 [Wikipedia](http://www.mediawiki.org/wiki/HHVM)
 * #136 [Etsy](https://codeascraft.com/2015/04/06/experimenting-with-hhvm-at-etsy/)
+* #434 [Liputan6](http://www.liputan6.com)
 
 # Others
+* [Bintang.com](http://www.bintang.com)
+* [Bola.com](http://www.bola.com)
 * [Box](http://tech.blog.box.com/2014/11/box-on-hhvm/)
 * [Dasteck Chemicals](http://www.dasteck.com/)
 * [Dyne](https://www.dyne.com/)
