@@ -50,7 +50,7 @@ This list is just the HHVM-specific options. Many standard PHP options are also 
 
 ## JIT Translation Cache Size
 
-The translation cache stores the JIT'd code. It's split into several sections depending on how often the code is (or is expected to be) executed.
+The translation cache stores the JIT'd code. It's split into several sections depending on how often the code is (or is expected to be) executed. The sum of all the bits has to be less than 2GB.
 
 | INI Setting | Documentation | Default |
 |-------------|---------------|---------|
