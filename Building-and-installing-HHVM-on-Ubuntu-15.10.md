@@ -1,0 +1,1 @@
+Identical to [Ubuntu 14.04](Building-and-installing-HHVM-on-Ubuntu-14.04).
