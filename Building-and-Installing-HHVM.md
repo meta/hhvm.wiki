@@ -6,7 +6,7 @@ Here are some guides for how to get HHVM up and running on your distro if you wa
 
 ## Common
 
-* [[Ubuntu 12.04|Building-and-installing-HHVM-on-Ubuntu-12.04]] / [[13.10|Building-and-installing-HHVM-on-Ubuntu-13.10]] / [[14.04|Building-and-installing-HHVM-on-Ubuntu-14.04]] / [[14.10|Building-and-installing-HHVM-on-Ubuntu-14.10]] / [[15.04|Building-and-installing-HHVM-on-Ubuntu-15.04]] 
+* [[Ubuntu 12.04|Building-and-installing-HHVM-on-Ubuntu-12.04]] / [[13.10|Building-and-installing-HHVM-on-Ubuntu-13.10]] / [[14.04|Building-and-installing-HHVM-on-Ubuntu-14.04]] / [[14.10|Building-and-installing-HHVM-on-Ubuntu-14.10]] / [[15.04|Building-and-installing-HHVM-on-Ubuntu-15.04]] / [[15.10|Building-and-installing-HHVM-on-Ubuntu-15.10]] 
 * [[Mint 15|Building-and-installing-HHVM-on-Mint-15]] / [[17|Building-and-installing-HHVM-on-Mint-17]]
 * [[Debian 7|Building-and-installing-HHVM-on-Debian-7]] / [[8|Building-and-installing-HHVM-on-Debian-8]]
 * [[Fedora 20 or 21|Building-and-installing-HHVM-on-Fedora-19-or-20]]
