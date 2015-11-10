@@ -80,6 +80,7 @@ cmake . \
     -DOPENSSL_SSL_LIBRARY=$(brew --prefix openssl)/lib/libssl.dylib \
     -DOPENSSL_INCLUDE_DIR=$(brew --prefix openssl)/include \
     -DOPENSSL_CRYPTO_LIBRARY=$(brew --prefix openssl)/lib/libcrypto.dylib \
+    -DCRYPT_LIB=$(brew --prefix openssl)/lib/libcrypto.dylib \
     -DTBB_INSTALL_DIR=$(brew --prefix tbb) \
     -DLIBSQLITE3_INCLUDE_DIR=$(brew --prefix sqlite)/include \
     -DLIBSQLITE3_LIBRARY=$(brew --prefix sqlite)/lib/libsqlite3.0.dylib \
