@@ -4,7 +4,7 @@ The following has been tested a few times and is working great afaik, if issues,
 
 ## Plan
 
-1. [Install GCC Version 4.9.2](#1-install-gcc-version-492)
+1. [Install GCC Version 5.2.0](#1-install-gcc-version-492)
 2. [Install Dependencies](#2-install-dependencies)
 3. [Get HHVM](#3-get-hhvm)
 4. [Install CMake](#4-install-cmake-version-302)
@@ -24,7 +24,7 @@ Appendix A. [List of Dependencies for GCC](#appendix-a-list-of-dependencies-for-
 Appendix B. [List of Dependencies for HHVM](#appendix-b-list-of-dependencies-for-hhvm)  
 Appendix C. [Install HHVM & Hack Man Pages](#appendix-c-install-hhvm--hack-man-pages)
 
-## 1. Install GCC Version 4.9.2
+## 1. Install GCC Version 5.2.0
 
 We need to install a newer version of GCC as the version which comes with CentOS is too old.
 
@@ -36,33 +36,32 @@ sudo yum install gcc-c++ libgcc glibc-devel libgcc.i686 glibc-devel.i686 binutil
 
 Note: Here we also installs 32-bit ('i386') C library and headers (`libgcc.i686` `glibc-devel.i686`). If you don't need to compile programs in 32-bits on your system, just configure with `--disable-multilib`
 
-<kbd>2</kbd> Download GCC v4.9.2
-````
-cd /tmp && sudo wget ftp://ftp.gnu.org/gnu/gcc/gcc-4.9.2/gcc-4.9.2.tar.gz -O gcc-current.tar.gz && \
-sudo mkdir gcc-current && sudo tar -zxvf gcc-current.tar.gz  -C /tmp/gcc-current --strip-components=1
-````
+<kbd>2</kbd> # Download GCC v5.2.0
+cd /tmp 
+wget ftp://ftp.gnu.org/gnu/gcc/gcc-5.2.0/gcc-5.2.0.tar.gz -O gcc-current.tar.gz
+mkdir gcc-current 
+sudo tar -zxvf gcc-current.tar.gz  -C /tmp/gcc-current --strip-components=1
 
-<kbd>3</kbd> Download Support Libraries: GMP, MPFR, MPC, ISL, CLOOG
+#Download Support Libraries: GMP, MPFR, MPC, ISL, CLOOG
 
-````
 ### gmp
-cd /tmp/gcc-current && sudo wget https://gmplib.org/download/gmp-6.0.0/gmp-6.0.0.tar.bz2 -O gmp-current.tar.bz2 && \
+cd /tmp/gcc-current && sudo wget https://gmplib.org/download/gmp-6.1.0/gmp-6.1.0.tar.bz2 -O gmp-current.tar.bz2 && \
 sudo mkdir gmp && sudo tar -jxvf gmp-current.tar.bz2  -C /tmp/gcc-current/gmp --strip-components=1
 
 ### mpfr
-cd /tmp/gcc-current && sudo wget http://www.mpfr.org/mpfr-current/mpfr-3.1.3.tar.bz2 -O mpfr-current.tar.bz2 && \
+cd /tmp/gcc-current && sudo wget http://ftp.gnu.org/gnu/mpfr/mpfr-3.1.3.tar.bz2 -O mpfr-current.tar.bz2 && \
 sudo mkdir mpfr && sudo tar -jxvf mpfr-current.tar.bz2  -C /tmp/gcc-current/mpfr --strip-components=1
 
 ### mpc
-cd /tmp/gcc-current && sudo wget http://www.multiprecision.org/mpc/download/mpc-1.0.3.tar.gz -O mpc-current.tar.gz && \
+cd /tmp/gcc-current && sudo wget ftp://ftp.gnu.org/gnu/mpc/mpc-1.0.3.tar.gz -O mpc-current.tar.gz && \
 sudo mkdir mpc && sudo tar -zxvf mpc-current.tar.gz  -C /tmp/gcc-current/mpc --strip-components=1
 
 ### isl
-cd /tmp/gcc-current && sudo wget ftp://ftp.irisa.fr/pub/mirrors/gcc.gnu.org/gcc/infrastructure/isl-0.12.2.tar.bz2 -O isl-current.tar.bz2 && \
+cd /tmp/gcc-current && sudo wget ftp://ftp.irisa.fr/pub/mirrors/gcc.gnu.org/gcc/infrastructure/isl-0.15.tar.bz2 -O isl-current.tar.bz2 && \
 sudo mkdir isl && sudo tar -jxvf isl-current.tar.bz2  -C /tmp/gcc-current/isl --strip-components=1
 
 ### cloog
-cd /tmp/gcc-current && sudo wget http://bastoul.net/cloog/pages/download/cloog-0.18.2.tar.gz -O cloog-current.tar.gz && \
+cd /tmp/gcc-current && sudo wget http://bastoul.net/cloog/pages/download/cloog-0.18.4.tar.gz -O cloog-current.tar.gz && \
 sudo mkdir cloog && sudo tar -zxvf cloog-current.tar.gz  -C /tmp/gcc-current/cloog --strip-components=1
 ````
 
