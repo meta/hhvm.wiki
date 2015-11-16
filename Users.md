@@ -17,6 +17,7 @@
 * [Escalate.eu](http://escalate.eu/)
 * [GREE](http://gree-corp.com)
 * [Hexagram - Native Advertising Exchange](https://hexagram.com/)
+* [Houzz](https://www.houzz.com)
 * Hyves
 * [Miles By Motorcycle](http://miles-by-motorcycle.com/engineeringblog.html)
 * [Miraheze](https://miraheze.org)
