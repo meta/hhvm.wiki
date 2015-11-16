@@ -65,7 +65,7 @@ cd /tmp/gcc-current && sudo wget http://bastoul.net/cloog/pages/download/cloog-0
 sudo mkdir cloog && sudo tar -zxvf cloog-current.tar.gz  -C /tmp/gcc-current/cloog --strip-components=1
 ````
 
-<kbd>4</kbd> Compile GCC
+###4 Compile GCC
 
 ````
 sudo mkdir /tmp/gcc-build && cd /tmp/gcc-build
@@ -74,7 +74,7 @@ sudo make
 sudo make install
 ````
 
-<kbd>5</kbd> Move Old GCC and Replace With New Version
+####5 Move Old GCC and Replace With New Version
 
 ````
 yum remove -y gcc gcc-c++ cpp
