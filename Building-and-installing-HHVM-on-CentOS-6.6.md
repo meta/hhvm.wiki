@@ -125,12 +125,12 @@ cd hhvm
 export CMAKE_PREFIX_PATH=/usr/local
 ````
 
-## 4. Install CMake Version 3.0.2
+## 4. Install CMake Version 3.4.0
 
 ````
 # Get CMake
 cd /tmp && \
-    wget http://www.cmake.org/files/v3.0/cmake-3.0.2.tar.gz -O cmake-current.tar.gz
+    wget https://cmake.org/files/v3.4/cmake-3.4.0.tar.gz -O cmake-current.tar.gz
 
 # Untar CMake
 mkdir cmake-current && \
@@ -150,12 +150,12 @@ export PATH=/usr/local/cmake/bin:$PATH
 sed -i '/export PATH/i PATH=$PATH:/usr/local/cmake/bin' ~/.bash_profile
 ````
 
-## 5. Install Boost Version 1.58.0
+## 5. Install Boost Version 1.59.0
 
 ````
 # Get Boost
 cd /tmp && \
-    wget http://sourceforge.net/projects/boost/files/boost/1.58.0/boost_1_58_0.tar.gz/download -O boost-current.tar.gz
+    wget http://sourceforge.net/projects/boost/files/boost/1.59.0/boost_1_59_0.tar.gz/download -O boost-current.tar.gz
 
 # Untar Boost
 mkdir boost-current && tar -zxvf boost-current.tar.gz  -C /tmp/boost-current --strip-components=1  && \
@@ -199,7 +199,7 @@ sudo make install
 ````
 # Get Libmemcached
 cd /tmp && \
-    wget http://launchpad.net/libmemcached/1.0/1.0.18/+download/libmemcached-1.0.18.tar.gz -O libmemcached-current.tar.gz
+    wget https://launchpad.net/libmemcached/1.0/1.0.18/+download/libmemcached-1.0.18.tar.gz -O libmemcached-current.tar.gz
 
 # Untar Libmemcached
 mkdir libmemcached-current && tar -zxvf libmemcached-current.tar.gz  -C /tmp/libmemcached-current --strip-components=1 && \
@@ -211,12 +211,12 @@ make
 sudo make install
 ````
 
-## 8. Install JEMalloc Version 3.5.1
+## 8. Install JEMalloc Version 4.0.4
 
 ````
 # Get JEMalloc
 cd /tmp && \
-    wget http://www.canonware.com/download/jemalloc/jemalloc-3.5.1.tar.bz2 -O jemalloc-current.tar.gz
+    wget http://www.canonware.com/download/jemalloc/jemalloc-4.0.4.tar.bz2 -O jemalloc-current.tar.gz
 
 # Untar JEMalloc
 mkdir jemalloc-current && tar -xjvf jemalloc-current.tar.gz  -C /tmp/jemalloc-current --strip-components=1 && \
@@ -233,7 +233,7 @@ sudo make install
 ````
 # Get SQLite
 cd /tmp && \
-    wget http://ftp.osuosl.org/pub/blfs/conglomeration/sqlite/sqlite-autoconf-3071502.tar.gz -O sqlite-current.tar.gz
+    wget http://ftp.osuosl.org/pub/blfs/conglomeration/sqlite/sqlite-autoconf-3090200.tar.gz -O sqlite-current.tar.gz
 
 # Untar SQLite
 mkdir sqlite-current && tar -zxvf sqlite-current.tar.gz  -C /tmp/sqlite-current --strip-components=1 && \
@@ -259,7 +259,7 @@ sudo chkconfig mysqld on
 ````
 # Get TBB
 cd /tmp && \
-    wget http://threadingbuildingblocks.org/sites/default/files/software_releases/source/tbb40_20120613oss_src.tgz -O tbb-current.tar.gz
+    wget https://www.threadingbuildingblocks.org/sites/default/files/software_releases/source/tbb44_20150728oss_src.tgz -O tbb-current.tar.gz
 
 # Untar TBB
 mkdir tbb-current && tar -zxvf tbb-current.tar.gz  -C /tmp/tbb-current --strip-components=1 && \
@@ -303,7 +303,7 @@ sudo cp libdwarf/dwarf.h /usr/include/
 ````
 # Get Ocaml
 cd /tmp && \
-    wget http://caml.inria.fr/pub/distrib/ocaml-4.01/ocaml-4.01.0.tar.gz -O ocaml-current.tar.gz
+    wget http://caml.inria.fr/pub/distrib/ocaml-4.02/ocaml-4.02.2.tar.gz -O ocaml-current.tar.gz
 
 # Untar OCaml
 mkdir ocaml-current && tar -zxvf ocaml-current.tar.gz  -C /tmp/ocaml-current --strip-components=1 && \
