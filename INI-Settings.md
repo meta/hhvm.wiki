@@ -111,6 +111,8 @@ The translation cache stores the JIT'd code. It's split into several sections de
 
 For changes from PHP 5 to PHP 7 which are backwards incompatible, INI options are available to choose which behavior HHVM respects. (Features which are not backwards incompatible are always available.)
 
+The vast majority of users will want to just set `hhvm.php7.all = 1` to fully enable PHP 7 mode and can ignore the rest of the options in this section. They are available primarily for advanced users who want to do a more gradual migration or otherwise track down compatibility issues.
+
 | INI Setting | Documentation | Default | PHP 7 RFC |
 |-------------|---------------|---------|-----------|
 | hhvm.php7.all | Default value for all of the below | _False_ | N/A |
