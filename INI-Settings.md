@@ -159,18 +159,18 @@ The vast majority of users will want to just set `hhvm.php7.all = 1` to fully en
 | hhvm.dump_ring_buffer_on_crash | | |
 | hhvm.dump_tc | dump contents of translation cache when executing program from the command line | _False_ |
 | hhvm.dump_tc_anchors | | |
-| hhvm.dynamic_extension_path | | |
-| hhvm.error_handling.assert_active | | |
-| hhvm.error_handling.assert_warning | | |
+| hhvm.dynamic_extension_path | path to look for extensions if a fully qualified path is not provided | |
+| hhvm.error_handling.assert_active | enable `assert()` evaluation | _False_ |
+| hhvm.error_handling.assert_warning | issue a PHP warning for each failed assertion | _False_ |
 | hhvm.error_handling.call_user_handler_on_fatals | Call a callback installed via `set_error_handler` when a fatal error occurs. | _False_ |
 | hhvm.error_handling.enable_hip_hop_errors | | |
 | hhvm.error_handling.max_loop_count | | |
-| hhvm.error_handling.max_serialized_string_size | | |
-| hhvm.error_handling.no_infinite_recursion_detection | | |
-| hhvm.error_handling.notice_frequency | | |
-| hhvm.error_handling.throw_exception_on_bad_method_call | | |
+| hhvm.error_handling.max_serialized_string_size | throw exception if unserializing a string greater than this amount | `64 * 1024 * 1024` (64 MB) |
+| hhvm.error_handling.no_infinite_recursion_detection | do not raise error if infinite recursion is detected | _False_ |
+| hhvm.error_handling.notice_frequency | log every N notices, where N is this number | 1 |
+| hhvm.error_handling.throw_exception_on_bad_method_call | throw an error if calling a method on a non-object | _True_ |
 | hhvm.error_handling.warn_too_many_arguments | | |
-| hhvm.error_handling.warning_frequency | | |
+| hhvm.error_handling.warning_frequency | log every N warnings, where N is this number | 1 |
 | hhvm.gdb_sync_chunks | | |
 | hhvm.hack.lang.ints_overflow_to_ints | Don't check if integer arithmetic might overflow, just use asm intrinsics and do whatever the underlying processor would do, most likely a twos-complement wraparound. If unset, then check for integer overflow, and promote up to a float if so. (Skipping the check is considerably faster.) | Value of hhvm.force_hh |
 | hhvm.hack.lang.look_for_typechecker | Make sure that Hack code is under a directory with a `.hhconfig` file, and error otherwise. | Inverse of value of hhvm.force_hh |
