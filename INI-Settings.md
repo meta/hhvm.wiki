@@ -272,7 +272,7 @@ The vast majority of users will want to just set `hhvm.php7.all = 1` to fully en
 | hhvm.proxy.retry | | |
 | hhvm.proxy.serve_urls | | |
 | hhvm.random_hot_funcs | | |
-| hhvm.record_code_coverage | | |
+| hhvm.record_code_coverage | turn on code coverage recording | _False_ |
 | hhvm.repo.authoritative | If `true`, you are specifying that you will be using HHVM's repo-authoritative mode to serve requests. | _False_ |
 | hhvm.repo.central.path | The path to the hhvm.hhbc file created when you compiled a repo-authoritative repo. | `""` |
 | hhvm.repo.commit | | |
@@ -315,11 +315,11 @@ The vast majority of users will want to just set `hhvm.php7.all = 1` to fully en
 | hhvm.server.dns_cache.enable | Whether HHVM should cache DNS lookups. | _False_ |
 | hhvm.server.dns_cache.ttl | TTL for DNS cache entries. | 600 |
 | hhvm.server.enable_cuf_async | | |
-| hhvm.server.enable_early_flush | | |
+| hhvm.server.enable_early_flush | allows chunked encoding responses | _True_ |
 | hhvm.server.enable_keep_alive | | |
 | hhvm.server.enable_magic_quotes_gpc | | |
 | hhvm.server.enable_on_demand_uncompress | | |
-| hhvm.server.enable_output_buffering | | |
+| hhvm.server.enable_output_buffering | Turn output buffering on. While output buffering is active no output is sent from the script (other than headers), instead the output is stored in an internal buffer. | _False_ |
 | hhvm.server.enable_ssl | | |
 | hhvm.server.enable_static_content_from_disk | | |
 | hhvm.server.enable_static_content_m_map | | |
@@ -329,13 +329,13 @@ The vast majority of users will want to just set `hhvm.php7.all = 1` to fully en
 | hhvm.server.exit_on_bind_fail | | |
 | hhvm.server.expires_active | | |
 | hhvm.server.expires_default | | |
-| hhvm.server.expose_hphp | | |
+| hhvm.server.expose_hphp | add `X-Powered-By` header | _True_ |
 | hhvm.server.expose_xfb_debug | | |
 | hhvm.server.expose_xfb_server | | |
 | hhvm.server.fatal_error_message | | |
 | hhvm.server.file_cache | | |
 | hhvm.server.file_socket | | |
-| hhvm.server.fix_path_info | | |
+| hhvm.server.fix_path_info | change fastcgi path from SCRIPT_FILENAME to PATH_TRANSLATED | _False_ |
 | hhvm.server.forbidden_as404 | | |
 | hhvm.server.force_chunked_encoding | | |
 | hhvm.server.force_compression.cookie | | |
@@ -377,14 +377,14 @@ The vast majority of users will want to just set `hhvm.php7.all = 1` to fully en
 | hhvm.server.ssl_certificate_key_file | | |
 | hhvm.server.ssl_port | | |
 | hhvm.server.startup_document | | |
-| hhvm.server.stat_cache | | |
-| hhvm.server.takeover_filename | | |
+| hhvm.server.stat_cache | Cache calls to stat | _False_ |
+| hhvm.server.takeover_filename | for port takeover between server instances | |
 | hhvm.server.thread_count | Number of worker threads serving web requests | 2 * number of CPUs |
 | hhvm.server.thread_drop_cache_timeout_seconds | | |
 | hhvm.server.thread_drop_stack | | |
 | hhvm.server.thread_job_lifo_switch_threshold | | |
 | hhvm.server.thread_job_max_queuing_milli_seconds | | |
-| hhvm.server.thread_round_robin | | |
+| hhvm.server.thread_round_robin | Last thread serves next | _False_ |
 | hhvm.server.tls_client_cipher_spec | | |
 | hhvm.server.tls_disable_tls1_2 | | |
 | hhvm.server.type | The type of server you are planning to use to help server up requests for the HHVM server. The default is `"Proxygen"`, but you can also specify `"fastcgi"` | `"Proxygen" |
@@ -400,7 +400,7 @@ The vast majority of users will want to just set `hhvm.php7.all = 1` to fully en
 | hhvm.server.use_direct_copy | | |
 | hhvm.server.user | | |
 | hhvm.server.utf8ize_replace | | |
-| hhvm.server.warmup_document | | |
+| hhvm.server.warmup_document | path to document that lists requests to warm up with | |
 | hhvm.server.warmup_throttle_request_count | | |
 | hhvm.server.warn_on_collection_to_array | | |
 | hhvm.server.whitelist_exec | | |
