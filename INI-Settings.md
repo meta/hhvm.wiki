@@ -305,8 +305,8 @@ The vast majority of users will want to just set `hhvm.php7.all = 1` to fully en
 | hhvm.server.always_populate_raw_post_data | | |
 | hhvm.server.always_use_relative_path | | |
 | hhvm.server.backlog | | |
-| hhvm.server.connection_limit | | |
-| hhvm.server.connection_timeout_seconds | | |
+| hhvm.server.connection_limit | | 0 |
+| hhvm.server.connection_timeout_seconds | | -1 |
 | hhvm.server.dangling_wait | | |
 | hhvm.server.default_charset_name | | |
 | hhvm.server.default_document | The default document that will be served if a page is not explicitly specified. | `"index.php"` |
