@@ -144,8 +144,7 @@ The vast majority of users will want to just set `hhvm.php7.all = 1` to fully en
 | hhvm.debug.local_memcache | | |
 | hhvm.debug.memcache_read_only | | |
 | hhvm.debug.native_stack_trace | | |
-| hhvm.debug.profiler_output_dir | Building with GOOGLE_CPU_PROFILER set lets you collect profiles from
-  5 the server or from the command line, this option lets you control where profiles get created | |
+| hhvm.debug.profiler_output_dir | Building with GOOGLE_CPU_PROFILER set lets you collect profiles from the server or from the command line, this option lets you control where profiles get created | |
 | hhvm.debug.record_input | whether to record bad HTTP requests to a file `/tmp/hphp_request_XXXXXX"` | _False_ |
 | hhvm.debug.server_error_message | send the error message to the output stream - corresponds to "display_errors" in PHP | |
 | hhvm.debug.simple_counter.sample_stack_count | | |
