@@ -211,31 +211,31 @@ The vast majority of users will want to just set `hhvm.php7.all = 1` to fully en
 | hhvm.hhir_stress_codegen_blocks | | |
 | hhvm.hhir_validate_ref_count | | |
 | hhvm.hot_func_count | | |
-| hhvm.http.default_timeout | | |
-| hhvm.http.slow_query_threshold | | |
+| hhvm.http.default_timeout | HTTP default timeout, in seconds | 30 |
+| hhvm.http.slow_query_threshold | in ms, log slow mysql queries as errors | 1000 |
 | hhvm.initial_named_entity_table_size | | |
 | hhvm.initial_static_string_table_size | | |
-| hhvm.keep_perf_pid_map | | |
-| hhvm.log.access_log_default_format | | |
+| hhvm.keep_perf_pid_map | don't delete the perf pid map | _False_ |
+| hhvm.log.access_log_default_format | default access log format if not specified, uses Apache access log formatting | `%h %l %u %t \"%r\" %>s %b` |
 | hhvm.log.admin_log.file | | |
 | hhvm.log.admin_log.format | | |
 | hhvm.log.admin_log.sym_link | | |
-| hhvm.log.always_escape_log | | |
+| hhvm.log.always_escape_log | whether to escape characters in error log | _True_ |
 | hhvm.log.always_log_unhandled_exceptions | Unhandled exceptions are PHP fatal errors, and AlwaysLogUnhandledExceptions will make sure they get logged even if a user’s error handler is installed for them. | true |
 | hhvm.log.drop_cache_chunk_size | | |
 | hhvm.log.file | The location of the HHVM error log file | stderr |
-| hhvm.log.header | | |
-| hhvm.log.header_mangle | | |
+| hhvm.log.header | Header includes timestamp, process id, 34 thread id, request id (counted from 1 since server starts), message id (counted from 1 since request started) and extra header text from command line option (see util/logger.cpp for implementation). | _False_ |
+| hhvm.log.header_mangle | This setting controls logging of potentially malicious headers.  If HeaderMangle is greater than 0, then HipHop will log one in every n requests where a header collision has occurred.  Such collisions almost certainly indicate a malicious attempt to set headers which are either set or filtered by a proxy. | _False_ |
 | hhvm.log.level | | |
-| hhvm.log.max_messages_per_request | | |
+| hhvm.log.max_messages_per_request | Controls maximum number of messages each request can log | -1 |
 | hhvm.log.native_stack_trace | | |
-| hhvm.log.no_silencer | | |
+| hhvm.log.no_silencer | even when silencer (`@`) operator is used, still output errors | _False_ |
 | hhvm.log.runtime_error_reporting_level | (numeric) corresponds to "error_reporting" in PHP | 8191 = E_ALL |
-| hhvm.log.sym_link | | |
-| hhvm.log.use_cronolog | | |
+| hhvm.log.sym_link | if using cronolog, create a symlink to the current log specified by `hhvm.log.file` | _False_ |
+| hhvm.log.use_cronolog | whether to switch logging to a new file every X time, useful for rotating logs | _False_ |
 | hhvm.log.use_log_file | | |
 | hhvm.log.use_request_log | | |
-| hhvm.log.use_syslog | | |
+| hhvm.log.use_syslog | log to syslog | _False_ |
 | hhvm.macros | | |
 | hhvm.mail.force_extra_parameters | | |
 | hhvm.mail.sendmail_path | | |
@@ -246,7 +246,7 @@ The vast majority of users will want to just set `hhvm.php7.all = 1` to fully en
 | hhvm.max_code_lines | | |
 | hhvm.max_low_mem_huge_pages | | |
 | hhvm.max_user_function_id | | |
-| hhvm.mysql.typed_results | | |
+| hhvm.mysql.typed_results | Zend returns strings and NULL only for MySQL results, not integers or floats. HHVM return ints (and, sometimes, actual doubles). This behavior can be disabled by setting TypedResults to false. | _True_ |
 | hhvm.mysql.slow_query_threshold | | |
 | hhvm.never_save_config | | |
 | hhvm.num_single_jit_requests | | |
@@ -257,7 +257,7 @@ The vast majority of users will want to just set `hhvm.php7.all = 1` to fully en
 | hhvm.pagelet_server.thread_round_robin | | |
 | hhvm.pcre_table_size | | |
 | hhvm.perf_data_map | | |
-| hhvm.perf_pid_map | | |
+| hhvm.perf_pid_map | whether to generate a perf pid map | _True_ |
 | hhvm.preg.backtrace_limit | | |
 | hhvm.preg.error_log | | |
 | hhvm.preg.recursion_limit | | |
