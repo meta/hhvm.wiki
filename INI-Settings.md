@@ -414,26 +414,26 @@ The vast majority of users will want to just set `hhvm.php7.all = 1` to fully en
 | hhvm.spin_on_crash | | |
 | hhvm.stack_args | | |
 | hhvm.static_file.extensions[ ] | Map of filename extensions to content types for use by the proxygen server | see [runtime-option.cpp](https://github.com/facebook/hhvm/blob/master/hphp/runtime/base/runtime-option.cpp#L1510-L1520) for defaults |
-| hhvm.stats.enable | | |
-| hhvm.stats.apc | | |
-| hhvm.stats.enable_hot_profiler | | |
-| hhvm.stats.max_slot | | |
-| hhvm.stats.memcache | | |
+| hhvm.stats.enable | enable stats collection | _False_ |
+| hhvm.stats.apc | | _False_|
+| hhvm.stats.enable_hot_profiler | enable xhprof | _True_ |
+| hhvm.stats.max_slot | | _False_ |
+| hhvm.stats.memcache | | _False_ |
 | hhvm.stats.memcache_key | | |
-| hhvm.stats.memory | | |
-| hhvm.stats.network_io | | |
+| hhvm.stats.memory | | _False_ |
+| hhvm.stats.network_io | | _False_ |
 | hhvm.stats.profiler_max_trace_buffer | | |
 | hhvm.stats.profiler_trace_buffer | | |
 | hhvm.stats.profiler_trace_expansion | | |
-| hhvm.stats.slot_duration | | |
-| hhvm.stats.sql | | |
-| hhvm.stats.sql_table | | |
-| hhvm.stats.web | | |
-| hhvm.stats.xsl | | |
+| hhvm.stats.slot_duration | in seconds | 600 |
+| hhvm.stats.sql | | _False_ |
+| hhvm.stats.sql_table | | _False_ |
+| hhvm.stats.web | | _False_ |
+| hhvm.stats.xsl | | _False_ |
 | hhvm.stats.xsl_proxy | | |
 | hhvm.tc_num_huge_cold_mb | | |
 | hhvm.tc_num_huge_hot_mb | | |
-| hhvm.timeouts_use_wall_time | | |
+| hhvm.timeouts_use_wall_time | Use walltime instead of cputime for timeouts | _False_|
 | hhvm.tutorial | | |
 | hhvm.tutorial.visited | | |
 | hhvm.utf8 | | |
