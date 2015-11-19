@@ -34,15 +34,15 @@ This list is just the HHVM-specific options. Many standard PHP options are also 
 | INI Setting | Documentation | Default |
 |-------------|---------------|---------|
 | hhvm.enable_alternative | | |
-| hhvm.enable_args_in_backtraces | | |
-| hhvm.enable_asp_tags | | |
+| hhvm.enable_args_in_backtraces | show arguments in PHP backtraces | _True_ |
+| hhvm.enable_asp_tags | is `<% %>` allowed | _False_ |
 | hhvm.enable_emit_switch | | |
 | hhvm.enable_emitter_stats | | |
 | hhvm.enable_hip_hop_experimental_syntax | | |
-| hhvm.enable_numa | | |
+| hhvm.enable_numa | Enable [NUMA](https://en.wikipedia.org/wiki/Non-uniform_memory_access) Integration | _False_ |
 | hhvm.enable_numa_local | | |
 | hhvm.enable_obj_destruct_call | If false, `__destruct()` methods will not be called on an object at the end of the request. This can be a performance benefit if your system and application can handle the memory requirements. Deallocation can occur all at one time. If true, then HHVM will run all `__destruct()` methods in the usual way | _False_ |
-| hhvm.enable_short_tags | | |
+| hhvm.enable_short_tags | allow `<?` | _True_ |
 | hhvm.enable_xhp | Enable XHP support in PHP files. (XHP is always enabled in Hack files.) | _False_ |
 | hhvm.enable_zend_compat | Enable the support layer for Zend PHP extensions. | _False_ |
 | hhvm.enable_zend_sorting | Enable the support for Zend PHP alike sort stability | _False_ |
@@ -72,9 +72,9 @@ The translation cache stores the JIT'd code. It's split into several sections de
 | hhvm.jit_global_data_size | | |
 | hhvm.jit_global_translation_limit | | |
 | hhvm.jit_keep_dbg_files | | |
-| hhvm.jit_llvm | | |
+| hhvm.jit_llvm | Experimental LLVM backend, see [this blog post](http://hhvm.com/blog/10205/llvm-code-generation-in-hhvm) for more information | _False_ |
 | hhvm.jit_loops | | |
-| hhvm.jit_max_translations | | |
+| hhvm.jit_max_translations | Limits the number of translations allowed per `srckey`, and once this limit is hit any further retranslation requests will result in a call out to the interpreter. | 12 |
 | hhvm.jit_no_gdb | | |
 | hhvm.jit_pgo | | |
 | hhvm.jit_pgo_hot_only | | |
@@ -86,7 +86,7 @@ The translation cache stores the JIT'd code. It's split into several sections de
 | hhvm.jit_profile_path | | |
 | hhvm.jit_profile_record | | |
 | hhvm.jit_profile_requests | | |
-| hhvm.jit_pseudomain | | |
+| hhvm.jit_pseudomain | Whether or not to JIT pseudomains (code that doesn't exist inside a class) | _True_ |
 | hhvm.jit_region_selector | | |
 | hhvm.jit_relocation_size | | |
 | hhvm.jit_require_write_lease | | |
@@ -129,34 +129,35 @@ The vast majority of users will want to just set `hhvm.php7.all = 1` to fully en
 |-------------|---------------|---------|
 | hhvm.allow_hhas | Allow executing "hhas" files -- code written directly in HHBC. Directly writing HHBC can easily crash HHVM, and is rarely a useful thing to do anyways. | _False_ |
 | hhvm.authoritative_mode | | |
-| hhvm.bypass_access_check | | |
-| hhvm.check_flush_on_user_close | | |
+| hhvm.bypass_access_check | `on makes debugger bypass access checks on class members` | |
+| hhvm.check_flush_on_user_close | Return error code is closing a stream in PHP did not flush the stream s well | _True_ |
 | hhvm.check_repo_auth_deserialize | | |
-| hhvm.check_return_type_hints | | |
-| hhvm.check_sym_link | | |
-| hhvm.code_coverage_output_file | | |
+| hhvm.check_return_type_hints | Whether to check return type hints at runtime | _True_  |
+| hhvm.check_sym_link | Whether to follow symlinks when looking up units in the bytecode cache | _True_ |
+| hhvm.code_coverage_output_file | specify an output file to store code coverage results at end of a script run | |
 | hhvm.color | | |
-| hhvm.debug.clear_input_on_success | | |
-| hhvm.debug.core_dump_email | | |
-| hhvm.debug.core_dump_report | | |
-| hhvm.debug.core_dump_report_directory | | |
+| hhvm.debug.clear_input_on_success | automatically delete requests that had a 200 response code when recording input | _True_ |
+| hhvm.debug.core_dump_email | email address to email core dump to | |
+| hhvm.debug.core_dump_report | whether or not to generate a core dump report | _True_ |
+| hhvm.debug.core_dump_report_directory | where to put the core dump report | `/tmp` |
 | hhvm.debug.full_backtrace | | |
 | hhvm.debug.local_memcache | | |
 | hhvm.debug.memcache_read_only | | |
 | hhvm.debug.native_stack_trace | | |
-| hhvm.debug.profiler_output_dir | | |
-| hhvm.debug.record_input | | |
+| hhvm.debug.profiler_output_dir | Building with GOOGLE_CPU_PROFILER set lets you collect profiles from
+  5 the server or from the command line, this option lets you control where profiles get created | |
+| hhvm.debug.record_input | whether to record bad HTTP requests to a file `/tmp/hphp_request_XXXXXX"` | _False_ |
 | hhvm.debug.server_error_message | send the error message to the output stream - corresponds to "display_errors" in PHP | |
 | hhvm.debug.simple_counter.sample_stack_count | | |
 | hhvm.debug.simple_counter.sample_stack_depth | | |
 | hhvm.debug.translate_leak_stack_trace | | |
-| hhvm.debug.translate_source | | |
+| hhvm.debug.translate_source | translate C++ file and line numbers into original PHP file and line numbers | _False_ |
 | hhvm.disable_some_repo_auth_notices | | |
 | hhvm.dump_ast | | |
 | hhvm.dump_bytecode | Before executing a PHP file, dump out its HHBC along with some interesting metadata, then continue executing the file. Useful only for debugging. | _False_ |
 | hhvm.dump_hhas | Instead of executing a PHP file, dump out an hhas file and exit. Useful for debugging, or if you need to directly write some hhas and need an easy way to get started. | _False_ |
 | hhvm.dump_ring_buffer_on_crash | | |
-| hhvm.dump_tc | | |
+| hhvm.dump_tc | dump contents of translation cache when executing program from the command line | _False_ |
 | hhvm.dump_tc_anchors | | |
 | hhvm.dynamic_extension_path | | |
 | hhvm.error_handling.assert_active | | |
