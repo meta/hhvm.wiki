@@ -41,7 +41,7 @@ This list is just the HHVM-specific options. Many standard PHP options are also 
 | hhvm.enable_hip_hop_experimental_syntax | | |
 | hhvm.enable_numa | | |
 | hhvm.enable_numa_local | | |
-| hhvm.enable_obj_destruct_call | | |
+| hhvm.enable_obj_destruct_call | If false, `__destruct()` methods will not be called on an object at the end of the request. This can be a performance benefit if your system and application can handle the memory requirements. Deallocation can occur all at one time. If true, then HHVM will run all `__destruct()` methods in the usual way | _False_ |
 | hhvm.enable_short_tags | | |
 | hhvm.enable_xhp | Enable XHP support in PHP files. (XHP is always enabled in Hack files.) | _False_ |
 | hhvm.enable_zend_compat | Enable the support layer for Zend PHP extensions. | _False_ |
@@ -68,7 +68,7 @@ The translation cache stores the JIT'd code. It's split into several sections de
 | hhvm.jit | Enables the JIT | _False_ on Windows, _True_ elsewhere |
 | hhvm.jit_always_interp_one | | |
 | hhvm.jit_disabled_by_hphpd | | |
-| hhvm.jit_enable_rename_function | | |
+| hhvm.jit_enable_rename_function | If `false`, `rename_function()` will throw a fatal error. And HHVM knowing that functions cannot be renamed can increase performance. | _False_ |
 | hhvm.jit_global_data_size | | |
 | hhvm.jit_global_translation_limit | | |
 | hhvm.jit_keep_dbg_files | | |
@@ -222,7 +222,7 @@ The vast majority of users will want to just set `hhvm.php7.all = 1` to fully en
 | hhvm.log.always_escape_log | | |
 | hhvm.log.always_log_unhandled_exceptions | Unhandled exceptions are PHP fatal errors, and AlwaysLogUnhandledExceptions will make sure they get logged even if a user’s error handler is installed for them. | true |
 | hhvm.log.drop_cache_chunk_size | | |
-| hhvm.log.file | | |
+| hhvm.log.file | The location of the HHVM error log file | stderr |
 | hhvm.log.header | | |
 | hhvm.log.header_mangle | | |
 | hhvm.log.level | | |
@@ -250,7 +250,7 @@ The vast majority of users will want to just set `hhvm.php7.all = 1` to fully en
 | hhvm.never_save_config | | |
 | hhvm.num_single_jit_requests | | |
 | hhvm.pagelet_server.queue_limit | | |
-| hhvm.pagelet_server.thread_count | | |
+| hhvm.pagelet_server.thread_count | This specifies the number of worker threads used to server web traffic in server mode. The number to set here is really quite experimental. If you use async, then this number can be the default. Otherwise, you might want a higher number. | 2x the number of CPU cores |
 | hhvm.pagelet_server.thread_drop_cache_timeout_seconds | | |
 | hhvm.pagelet_server.thread_drop_stack | | |
 | hhvm.pagelet_server.thread_round_robin | | |
@@ -272,8 +272,8 @@ The vast majority of users will want to just set `hhvm.php7.all = 1` to fully en
 | hhvm.proxy.serve_urls | | |
 | hhvm.random_hot_funcs | | |
 | hhvm.record_code_coverage | | |
-| hhvm.repo.authoritative | | |
-| hhvm.repo.central.path | | |
+| hhvm.repo.authoritative | If `true`, you are specifying that you will be using HHVM's repo-authoritative mode to serve requests. | _False_ |
+| hhvm.repo.central.path | The path to the hhvm.hhbc file created when you compiled a repo-authoritative repo. | `""` |
 | hhvm.repo.commit | | |
 | hhvm.repo.debug_info | | |
 | hhvm.repo.journal | | |
@@ -299,6 +299,7 @@ The vast majority of users will want to just set `hhvm.php7.all = 1` to fully en
 | hhvm.sandbox.logs_root | | |
 | hhvm.sandbox.sandbox_mode | | |
 | hhvm.script_mode | | |
+| hhvm.server_variables | Set the contents of the `$_SERVER` variable  | `$_SERVER` |
 | hhvm.server.allow_duplicate_cookies | | |
 | hhvm.server.allowed_exec_cmds | Only effective if `hhvm.server.whitelist_exec` is true. | |
 | hhvm.server.always_populate_raw_post_data | | |
@@ -308,7 +309,7 @@ The vast majority of users will want to just set `hhvm.php7.all = 1` to fully en
 | hhvm.server.connection_timeout_seconds | | |
 | hhvm.server.dangling_wait | | |
 | hhvm.server.default_charset_name | | |
-| hhvm.server.default_document | | |
+| hhvm.server.default_document | The default document that will be served if a page is not explicitly specified. | `"index.php"` |
 | hhvm.server.default_server_name_suffix | | |
 | hhvm.server.dns_cache.enable | Whether HHVM should cache DNS lookups. | _False_ |
 | hhvm.server.dns_cache.ttl | TTL for DNS cache entries. | 600 |
@@ -321,7 +322,7 @@ The vast majority of users will want to just set `hhvm.php7.all = 1` to fully en
 | hhvm.server.enable_ssl | | |
 | hhvm.server.enable_static_content_from_disk | | |
 | hhvm.server.enable_static_content_m_map | | |
-| hhvm.server.error_document404 | | |
+| hhvm.server.error_document404 | The default 404 error document that will be served when a 404 error occurs. | `"index.php"` |
 | hhvm.server.error_document500 | | |
 | hhvm.server.evil_shutdown | | |
 | hhvm.server.exit_on_bind_fail | | |
@@ -358,7 +359,7 @@ The vast majority of users will want to just set `hhvm.php7.all = 1` to fully en
 | hhvm.server.memory_head_room | | |
 | hhvm.server.output_handler | | |
 | hhvm.server.path_debug | | |
-| hhvm.server.port | | |
+| hhvm.server.port | The port on which the HHVM server will listen for requests. | 80 |
 | hhvm.server.prod_server_port | | |
 | hhvm.server.psp_timeout_seconds | | |
 | hhvm.server.request_body_read_limit | | |
@@ -385,7 +386,7 @@ The vast majority of users will want to just set `hhvm.php7.all = 1` to fully en
 | hhvm.server.thread_round_robin | | |
 | hhvm.server.tls_client_cipher_spec | | |
 | hhvm.server.tls_disable_tls1_2 | | |
-| hhvm.server.type | | |
+| hhvm.server.type | The type of server you are planning to use to help server up requests for the HHVM server. The default is `"Proxygen"`, but you can also specify `"fastcgi"` | `"Proxygen" |
 | hhvm.server.unserialization_whitelist_check | | |
 | hhvm.server.unserialization_whitelist_check_warning_only | | |
 | hhvm.server.upload.enable_file_uploads | | |
@@ -408,7 +409,7 @@ The vast majority of users will want to just set `hhvm.php7.all = 1` to fully en
 | hhvm.simple_xml.empty_namespace_matches_all | | |
 | hhvm.simulate_arm | | |
 | hhvm.small_step | | |
-| hhvm.source_root | | |
+| hhvm.source_root | For server mode, this will hold the path to the root of the directory of the code being served up. This setting is _useless_ in repo-authoritative mode. | working directory of HHVM process |
 | hhvm.spin_on_crash | | |
 | hhvm.stack_args | | |
 | hhvm.static_file.extensions[ ] | Map of filename extensions to content types for use by the proxygen server | see [runtime-option.cpp](https://github.com/facebook/hhvm/blob/master/hphp/runtime/base/runtime-option.cpp#L1510-L1520) for defaults |
