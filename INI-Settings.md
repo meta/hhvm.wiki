@@ -132,7 +132,7 @@ The vast majority of users will want to just set `hhvm.php7.all = 1` to fully en
 | hhvm.bypass_access_check | `on makes debugger bypass access checks on class members` | |
 | hhvm.check_flush_on_user_close | Return error code is closing a stream in PHP did not flush the stream s well | _True_ |
 | hhvm.check_repo_auth_deserialize | | |
-| hhvm.check_return_type_hints | Whether to check return type hints at runtime | _True_  |
+| hhvm.check_return_type_hints | Whether to check return type hints at runtime, and if so how. 0 means no return type checking. 1 - Raises E_WARNING if a return type hint fails.  2 - Raises E_RECOVERABLE_ERROR if regular return type hint fails, raises E_WARNING if soft return type hint fails. If a regular return type hint fails, it's possible for execution to resume normally if the user error handler doesn't throw and returns something other than boolean false. 3 - Same as 2, except if a regular type hint fails the runtime will not allow execution to resume normally; if the user error handler returns something other than boolean false, the runtime will throw a fatal error (this goes together with Option::HardReturnTypeHints) | 2 |
 | hhvm.check_sym_link | Whether to follow symlinks when looking up units in the bytecode cache | _True_ |
 | hhvm.code_coverage_output_file | specify an output file to store code coverage results at end of a script run | |
 | hhvm.color | | |
