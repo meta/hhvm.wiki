@@ -34,16 +34,14 @@ sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4.6 40 \
 sudo update-alternatives --set gcc /usr/bin/gcc-4.8
 ```
 
-### Installing Boost 1.49
+### Installing Boost 1.55
 
-Similarly, HHVM requires Boost 1.49, but Ubuntu 12.04 only ships with 1.48.  To get a more recent version, follow these steps:
+Similarly, HHVM requires Boost 1.51, but Ubuntu 12.04 only ships with 1.48.  To get a more recent version, follow these steps:
 
 ```sh
-sudo add-apt-repository ppa:mapnik/boost
+sudo add-apt-repository ppa:boost-latest/ppa
 sudo apt-get update
-sudo apt-get install libboost1.49-dev libboost-regex1.49-dev \
-  libboost-system1.49-dev libboost-program-options1.49-dev \
-  libboost-filesystem1.49-dev libboost-thread1.49-dev
+sudo apt-get install libboost1.55-all-dev
 ```
 
 ### Build ocaml
