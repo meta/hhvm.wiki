@@ -2,7 +2,7 @@ Our release cadence tries for every 8 weeks on Fridays. The branch for a particu
 
 # Dates
 
-* 3.11.0 -- December 4th 2015 (cut on November 23rd 2015) -- likely to be slightly delayed to ensure PHP 7 stability
+* 3.11.0 -- December 4th 2015 (cut on November 23rd 2015) -- will be delayed to ensure PHP 7 stability
 * 3.12.0 -- January 29th 2016 (cut on January 18 2016)
 
 # Previous Releases
