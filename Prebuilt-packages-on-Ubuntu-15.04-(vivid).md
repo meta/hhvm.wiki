@@ -1,1 +1,1 @@
-This has move to our [official docs](http://docs.hhvm.com/hhvm/installation/linux#ubuntu-15.04-vivid)
+This has moved to our [official docs](http://docs.hhvm.com/hhvm/installation/linux#ubuntu-15.04-vivid)
