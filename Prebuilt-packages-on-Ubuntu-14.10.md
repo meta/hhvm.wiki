@@ -1,1 +1,0 @@
-This has moved to our [official docs](http://docs.hhvm.com/hhvm/installation/linux#ubuntu-14.10-utopic)
