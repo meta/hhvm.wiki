@@ -9,7 +9,7 @@ Here are some guides for how to get HHVM up and running on your distro if you wa
 * [Ubuntu 15.04 (Vivid)](http://docs.hhvm.com/hhvm/installation/building-from-source#ubuntu-15.04-vivid)
 * [Ubuntu 14.04 (Trusty)](http://docs.hhvm.com/hhvm/installation/building-from-source#ubuntu-14.04-trusty)
 * [Debian 8 (Jessie)](http://docs.hhvm.com/hhvm/installation/building-from-source#debian-8-jessie)
-* [Mac OS X 10.10](http://docs.hhvm.com/hhvm/installation/building-from-source#mac-os-x-homebrew)
+* [Mac OS X 10.10 with Homebrew](http://docs.hhvm.com/hhvm/installation/building-from-source#mac-os-x-homebrew)
 
 ## Unsupported
 
@@ -36,6 +36,7 @@ Here are some guides for how to get HHVM up and running on your distro if you wa
 * [FreeBSD 8.2](Building and Installing on FreeBSD 8.2)
 * [Gentoo](Building and installing HHVM on Gentoo)
 * [Mac OS X 10.9](Building and installing HHVM on OSX 10.9)
+* [Mac OS X 10.10 with MacPorts](Building and installing HHVM on OSX 10.10 with MacPorts)
 * [Ubuntu 9.10](Building and Installing on Ubuntu 9.10)
 * [Ubuntu 10.04](Building and installing on Ubuntu 10.04 LTS)
 * [Ubuntu 10.10](Building and installing on Ubuntu 10.10)
