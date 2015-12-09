@@ -1,0 +1,1 @@
+See [official docs](http://docs.hhvm.com/hack/typechecker/install)
