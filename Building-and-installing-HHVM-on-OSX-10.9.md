@@ -121,7 +121,7 @@ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/
 ```sh
 brew tap homebrew/dupes
 brew tap homebrew/versions
-brew tap mcuadros/homebrew-hhvm
+brew tap hhvm/homebrew-hhvm
 ```
 
 ### Install master HHVM version
