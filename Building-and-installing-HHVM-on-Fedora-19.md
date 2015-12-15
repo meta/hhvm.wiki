@@ -19,9 +19,8 @@ cd ..
 #### Google glog
 
 ```sh
-wget https://google-glog.googlecode.com/files/glog-0.3.3.tar.gz
-tar zxvf glog-0.3.3.tar.gz
-cd glog-0.3.3
+git clone https://github.com/google/glog.git
+cd glog
 ./configure --prefix=$CMAKE_PREFIX_PATH
 make
 make install
