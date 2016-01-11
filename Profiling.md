@@ -8,7 +8,7 @@ HHVM natively supports [the xhprof extension](http://php.net/manual/en/book.xhpr
 
 Although the earliest and least fancy of tools in Facebook's historical performance tuning story, this got us an extremely long way. We'd record 1:N requests, throw them into a DB, and have offline scripts (similar to those provided in the library above) aggregate those into 10m rollups per endpoint, then aggregate those into 1h rollups, 1d rollups, etc. It's not in wide use at FB to this day only since its notion of "function call" doesn't deal well with Hack's async functions.
 
-# Strobelight
+# Linux `perf` Tools
 
 You can use the Linux `perf` tool to look at HHVM performance. HHVM can spit out metadata for `perf` to use so that its stack traces can look into even JITted code. This is extremely good for profiling HHVM itself (as opposed to the code running on it), as well as looking into complex systems interactions. However, since it's kernel-based, getting any sort of PHP metadata, such as even which endpoint a trace is running, is very difficult.
 
