@@ -4,6 +4,7 @@
 * #5 [Baidu](http://www.baidu.com)
 * #7 [Wikipedia](http://www.mediawiki.org/wiki/HHVM)
 * #136 [Etsy](https://codeascraft.com/2015/04/06/experimenting-with-hhvm-at-etsy/)
+* #283 [Weebly](http://www.weebly.com)
 * #389 [Liputan6](http://www.liputan6.com)
 
 # Others
