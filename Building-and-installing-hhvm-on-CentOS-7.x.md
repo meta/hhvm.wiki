@@ -23,6 +23,9 @@ Use the following shell script to compile HHVM on CentOS 7.x
 	git clone https://github.com/facebook/hhvm -b master  hhvm  --recursive
 	cd hhvm
 
+        # We have to run.
+        ./configure
+
 	# Okay let's go
 	cmake .
 	# Multithreads compiling
