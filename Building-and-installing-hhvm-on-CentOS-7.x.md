@@ -18,6 +18,10 @@ Use the following shell script to compile HHVM on CentOS 7.x
 	glog-devel oniguruma-devel ocaml gperf enca libjpeg-turbo-devel openssl-devel \
 	mariadb mariadb-server make -y
 
+	# Optional dependencies (these extensions are not built by default)
+
+	yum install {fribidi,libc-client}-devel -y
+
 	# Get our hhvm
 	cd /tmp
 	git clone https://github.com/facebook/hhvm -b master  hhvm  --recursive
