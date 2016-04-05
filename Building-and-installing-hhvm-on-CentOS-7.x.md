@@ -13,7 +13,7 @@ yum install cpp gcc-c++ cmake git psmisc {binutils,boost,jemalloc,numactl}-devel
 lib{xslt,event,yaml,vpx,png,zip,icu,mcrypt,memcached,cap,dwarf}-devel \
 {unixODBC,expat,mariadb}-devel lib{edit,curl,xml2,xslt}-devel \
 glog-devel oniguruma-devel ocaml gperf enca libjpeg-turbo-devel openssl-devel \
-mariadb mariadb-server {fribidi,libc-client}-devel make -y
+mariadb mariadb-server {fribidi,libc-client}-devel inotify-tools make -y
 
 #Install HHVM
 rpm -Uvh http://mirrors.linuxeye.com/hhvm-repo/7/x86_64/hhvm-3.12.0-1.el7.centos.x86_64.rpm
