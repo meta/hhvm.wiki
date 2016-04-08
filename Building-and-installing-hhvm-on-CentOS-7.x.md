@@ -17,3 +17,20 @@ mariadb mariadb-server {fribidi,libc-client}-devel inotify-tools make -y
 
 #Install HHVM
 rpm -Uvh http://mirrors.linuxeye.com/hhvm-repo/7/x86_64/hhvm-3.12.0-1.el7.centos.x86_64.rpm
+
+#Source Install
+# Get our hhvm
+cd /tmp
+git clone https://github.com/facebook/hhvm -b master  hhvm  --recursive
+cd hhvm
+We have to run. ./configure
+# Okay let's go
+cmake .
+# Multithreads compiling
+make -j$(($(nproc)+1))
+# Compiled?
+./hphp/hhvm/hhvm --version
+# Install it
+make install
+# Final
+hhvm --version
