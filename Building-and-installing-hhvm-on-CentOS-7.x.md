@@ -1,49 +1,43 @@
-# Need to be ran under root priv or you can sudo it
-# Update your CentOS first
-yum update -y
+Use the following shell script to compile HHVM on CentOS 7.x
 
-# Then you need to get EPEL repositories
+    # Need to be ran under root priv or you can sudo it
+    # Update your CentOS first
+    yum update -y
 
-rpm -Uvh http://dl.fedoraproject.org/pub/epel/7/x86_64/e/epel-release-7-5.noarch.rpm
+    # Then you need to get EPEL repositories
 
-# Install some dependencies 
+    rpm -Uvh http://dl.fedoraproject.org/pub/epel/7/x86_64/e/epel-release-7-5.noarch.rpm
 
-yum install cpp gcc-c++ cmake git psmisc {binutils,boost,jemalloc,numactl}-devel \
-{ImageMagick,sqlite,tbb,bzip2,openldap,readline,elfutils-libelf,gmp,lz4,pcre}-devel \
-lib{xslt,event,yaml,vpx,png,zip,icu,mcrypt,memcached,cap,dwarf}-devel \
-{unixODBC,expat,mariadb}-devel lib{edit,curl,xml2,xslt}-devel \
-glog-devel oniguruma-devel ocaml gperf enca libjpeg-turbo-devel openssl-devel \
-mariadb mariadb-server {fribidi,libc-client}-devel inotify-tools make -y
+    # Install some dependencies 
 
-#Install HHVM
-rpm -Uvh http://mirrors.linuxeye.com/hhvm-repo/7/x86_64/hhvm-3.12.0-1.el7.centos.x86_64.rpm
+    yum install cpp gcc-c++ cmake git psmisc {binutils,boost,jemalloc,numactl}-devel \
+    {ImageMagick,sqlite,tbb,bzip2,openldap,readline,elfutils-libelf,gmp,lz4,pcre}-devel \
+    lib{xslt,event,yaml,vpx,png,zip,icu,mcrypt,memcached,cap,dwarf}-devel \
+    {unixODBC,expat,mariadb}-devel lib{edit,curl,xml2,xslt}-devel \
+    glog-devel oniguruma-devel ocaml gperf enca libjpeg-turbo-devel openssl-devel \
+    mariadb mariadb-server make -y
 
-#Source Install
+    # Optional dependencies (these extensions are not built by default)
 
-`cd /tmp`
+    yum install {fribidi,libc-client}-devel -y
 
-`git clone https://github.com/facebook/hhvm -b master  hhvm  --recursive`
+    # Get our hhvm
+    cd /tmp
+    git clone https://github.com/facebook/hhvm -b master  hhvm  --recursive
+    cd hhvm
 
-`cd hhvm`
+# We have to run. ./configure
 
-`We have to run. ./configure`
+    # Okay let's go
+    cmake .
+    # Multithreads compiling
+    make -j$(($(nproc)+1))
+    # Compiled?
+    ./hphp/hhvm/hhvm --version
+    # Install it
+    make install
+    # Final
+    hhvm --version
 
-`# Okay let's go`
 
-`cmake .`
-
-`# Multithreads compiling`
-
-`make -j$(($(nproc)+1))`
-
-`# Compiled?`
-
-`./hphp/hhvm/hhvm --version`
-
-`# Install it`
-
-`make install`
-
-`# Final`
-
-`hhvm --version`
+Or you can use [Prebuilt Packages on Centos 7](https://github.com/facebook/hhvm/wiki/Prebuilt-Packages-on-Centos-7.x)
