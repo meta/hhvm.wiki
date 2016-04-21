@@ -1,4 +1,5 @@
-#Please KEEP THIS COMPILING FROMS SOURCE. FOR RPMS AND PRE-BUILT PLEASE SEE BELOW
+> Please Don't remove the information about this compiling from source. If you like RPMS or PRE-BUILD  please see below (end of this page) and please don't change this page to pre-built information!
+
 Use the following shell script to compile HHVM on CentOS 7.x
 
     # Need to be ran under root priv or you can sudo it
