@@ -39,6 +39,13 @@ wget http://www.geocities.jp/kosako3/oniguruma/archive/onig-5.9.5.tar.gz &&
 tar xvzf onig-5.9.5.tar.gz && cd onig-5.9.5 &&
 ./configure && make && make install
 ```
+or
+```sh
+cd /opt
+wget https://github.com/kkos/oniguruma/releases/download/v5.9.6/onig-5.9.6.tar.gz &&
+tar xvzf onig-5.9.6.tar.gz && cd onig-5.9.6 &&
+./configure && make && make install
+```
 
 ### Mcrypt
 
