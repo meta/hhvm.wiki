@@ -8,11 +8,12 @@
 
 ## Install some dependencies
 
-    yum install cpp gcc-c++ cmake git psmisc {binutils,boost,jemalloc,numactl}-devel \ 
-    {ImageMagick,sqlite,tbb,bzip2,openldap,readline,elfutils-libelf,gmp,lz4,pcre}-devel \ 
-    lib{xslt,event,yaml,vpx,png,zip,icu,mcrypt,memcached,cap,dwarf}-devel \ {unixODBC,expat,mariadb}-devel 
-    lib{edit,curl,xml2,xslt}-devel \ glog-devel oniguruma-devel ocaml gperf enca libjpeg-turbo-devel openssl-devel \ 
-    mariadb mariadb-server {fribidi,libc-client}-devel make -y
+    yum install cpp gcc-c++ cmake git psmisc {binutils,boost,jemalloc,numactl}-devel \
+    {ImageMagick,sqlite,tbb,bzip2,openldap,readline,elfutils-libelf,gmp,lz4,pcre}-devel \
+    lib{xslt,event,yaml,vpx,png,zip,icu,mcrypt,memcached,cap,dwarf}-devel \
+    {unixODBC,expat,mariadb}-devel lib{edit,curl,xml2,xslt}-devel \
+    glog-devel oniguruma-devel ocaml gperf enca libjpeg-turbo-devel openssl-devel \
+    mariadb mariadb-server make -y
 
 ## Install HHVM
     
