@@ -17,3 +17,5 @@
 ## Install HHVM
     
     rpm -Uvh http://mirrors.linuxeye.com/hhvm-repo/7/x86_64/hhvm-3.12.0-1.el7.centos.x86_64.rpm
+
+Another version: http://mirrors.linuxeye.com/hhvm-repo/7/x86_64/
