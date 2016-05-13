@@ -21,7 +21,7 @@ Use the following shell script to compile HHVM on CentOS 7.x
 
     # Optional dependencies (these extensions are not built by default)
 
-    yum install {fribidi,libc-client}-devel -y
+    yum install {fribidi,libc-client,glib2}-devel -y
 
     # Get our hhvm
     cd /tmp
