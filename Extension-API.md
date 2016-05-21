@@ -1,6 +1,6 @@
 HHVM provides a set of APIs for adding built-in functionality to the runtime either by way of pure PHP code, or a combination of PHP and C++ (HNI), or by C++ code and a JSON IDL file.
 
-The IDL method for providing extensions is deprecated and is slowly being removed from the codebase, in favour of the new HNI method. The IDL method is documented in the code at [hphp/doc/extension.development](https://github.com/facebook/hhvm/blob/master/hphp/doc/extension.development).
+The IDL method for providing extensions is deprecated. The new HNI method should be used instead.
 
 ## PHP-only extensions
 
