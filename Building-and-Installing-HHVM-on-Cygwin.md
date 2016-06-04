@@ -144,5 +144,5 @@ LIBSQLITE3 (will use bundled)
 DOUBLE_CONVERSION (will use bundled)
 LZ4 (will use bundled)
 
-# q: Does it works kind of same fast on Cygwin as in Linux?
+### q: Does it works kind of same fast on Cygwin as in Linux?
  * , please someone who knows answer.
