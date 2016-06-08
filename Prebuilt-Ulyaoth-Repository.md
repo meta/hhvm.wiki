@@ -3,21 +3,21 @@
 To install the repository please visit:
 
 ```
-https://community.ulyaoth.net/threads/ulyaoth-repositories.3/
+https://www.ulyaoth.net/resources/categories/repository.1/
 ```
 
 To find the latest available version:
 
 ```
-https://community.ulyaoth.net/threads/package-ulyaoth-hhvm.20/
+https://www.ulyaoth.net/resources/hhvm.21/
 ```
-
-All packages are built on the OS itself, i.e. RHEL 7 is really built on a RHEL 7 machine.
 
 We currently support:
 - Fedora 19
 - Fedora 20
 - Fedora 21
+- Fedora 22
+- Fedora 23
 - RHEL 7
 - CentOS 7
 - OracleLinux 7
