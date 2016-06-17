@@ -2,8 +2,9 @@ This process was tested against HHVM 3.5
 
 ----
 
-## Dependencies
+## Install Various Dependencies
 
+Dependencies from Amazon Linux and EPEL
 ```sh
 sudo yum-config-manager --enable epel && \
 sudo yum -y update && \
@@ -66,36 +67,21 @@ sudo yum -y install \
 ```
 
 OCaml
-```
+```sh
 sudo yum-config-manager --add-repo http://download.opensuse.org/repositories/home:ocaml/CentOS_6/home:ocaml.repo
 sudo yum install ocaml
 ```
 
 Google glog
-```
+```sh
 sudo yum install https://storage.googleapis.com/google-code-archive-downloads/v2/code.google.com/google-glog/glog-0.3.0-1.i386.rpm https://storage.googleapis.com/google-code-archive-downloads/v2/code.google.com/google-glog/glog-devel-0.3.0-1.i386.rpm
 ```
 
-### Checkout HHVM and submodules
-
+Intel Threading Building Blocks (tbb) (>=4.)
 ```sh
-cd ~ && \
-git clone git://github.com/facebook/hhvm.git && \
-cd hhvm && \
-git checkout HHVM-3.5 && \
-git submodule update --init --recursive && \
-export CMAKE_PREFIX_PATH=`pwd`/.. && \
-cd ..
-```
-
-### Intel Thread Building Blocks (tbb) (4.0 or newer)
-
-This build of Amazon Linux only has TBB 2.x available, so we need to compile a newer version from source. Known issues: [#1568](https://github.com/facebook/hhvm/issues/1568). Building on a t2.micro is quite slow, see issue [#1362](https://github.com/facebook/hhvm/issues/1362). It's suggested that we change our instance to a faster one (for example, a c3.8xlarge) temporarily to build TBB, then back to the t2.micro once completed.
-
-```sh
-wget https://www.threadingbuildingblocks.org/sites/default/files/software_releases/source/tbb42_20130725oss_src.tgz && \
-tar zxvf tbb42*.tgz && \
-cd tbb42* && \
+wget https://www.threadingbuildingblocks.org/sites/default/files/software_releases/source/tbb44_20160526oss_src_0.tgz && \
+tar zxvf tbb44*.tgz && \
+cd tbb44* && \
 cd src && \
 make && \
 cd .. && \
@@ -108,30 +94,15 @@ sudo ln -s /usr/lib64/libtbb.so.2 /usr/lib64/libtbb.so && \
 cd ..
 ```
 
-### libDwarf
+### Checkout HHVM and submodules
 
 ```sh
-git clone git://git.code.sf.net/p/libdwarf/code libdwarf && \
-cd libdwarf/libdwarf && \
-git checkout 2346f43f57f0ae768adffa55ea84b281d3aa71da && \
-./configure && \
-make && \
-sudo cp libdwarf.a /usr/lib64/ && \
-sudo cp libdwarf.h /usr/include/ && \
-sudo cp dwarf.h /usr/include/ && \
-cd ../..
-```
-
-### Google glog
-
-```sh
-wget https://google-glog.googlecode.com/files/glog-0.3.3.tar.gz && \
-tar zxvf glog-0.3.3.tar.gz && \
-svn checkout http://google-glog.googlecode.com/svn/trunk/ google-glog && \
-cd google-glog && \
-./configure --prefix=/usr && \
-make && \
-sudo make install && \
+cd ~ && \
+git clone git://github.com/facebook/hhvm.git && \
+cd hhvm && \
+git checkout HHVM-3.5 && \
+git submodule update --init --recursive && \
+export CMAKE_PREFIX_PATH=`pwd`/.. && \
 cd ..
 ```
 
