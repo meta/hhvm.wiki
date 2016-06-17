@@ -56,7 +56,6 @@ sudo yum -y install \
 	lz4-devel \
 	numactl-devel \
 	sqlite-devel \
-	tbb-devel \
 	unixODBC-devel \
 	fribidi-devel \
 	fastlz-devel \
