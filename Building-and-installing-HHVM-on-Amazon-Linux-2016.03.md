@@ -69,17 +69,24 @@ sudo yum -y install \
 OCaml
 ```sh
 sudo yum-config-manager --add-repo http://download.opensuse.org/repositories/home:ocaml/CentOS_6/home:ocaml.repo
-sudo yum install ocaml
+sudo yum -y install ocaml
 sudo yum-config-manager --disable home_ocaml
 ```
 
 Google glog
 ```sh
-sudo yum install https://storage.googleapis.com/google-code-archive-downloads/v2/code.google.com/google-glog/glog-0.3.0-1.i386.rpm https://storage.googleapis.com/google-code-archive-downloads/v2/code.google.com/google-glog/glog-devel-0.3.0-1.i386.rpm
+wget https://google-glog.googlecode.com/files/glog-0.3.3.tar.gz && \
+tar zxvf glog-0.3.3.tar.gz && \
+cd glog-0.3.3 && \
+./configure --prefix=/usr && \
+make && \
+sudo make install && \
+cd ..
 ```
 
 Intel Threading Building Blocks (tbb) (>=4.)
 ```sh
+sudo yum -y remove tbb tbb-devel && \
 cd ~ && \
 wget https://www.threadingbuildingblocks.org/sites/default/files/software_releases/source/tbb44_20160526oss_src_0.tgz && \
 tar zxvf tbb44*.tgz && \
