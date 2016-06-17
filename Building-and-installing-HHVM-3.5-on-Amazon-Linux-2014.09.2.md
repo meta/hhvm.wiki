@@ -1,4 +1,4 @@
-This process was tested against HHVM 3.5
+This process was tested against HHVM 3.14.1
 
 ----
 
@@ -79,6 +79,7 @@ sudo yum install https://storage.googleapis.com/google-code-archive-downloads/v2
 
 Intel Threading Building Blocks (tbb) (>=4.)
 ```sh
+cd ~ && \
 wget https://www.threadingbuildingblocks.org/sites/default/files/software_releases/source/tbb44_20160526oss_src_0.tgz && \
 tar zxvf tbb44*.tgz && \
 cd tbb44* && \
@@ -94,40 +95,31 @@ sudo ln -s /usr/lib64/libtbb.so.2 /usr/lib64/libtbb.so && \
 cd ..
 ```
 
-### Checkout HHVM and submodules
-
+Checkout HHVM and submodules
 ```sh
 cd ~ && \
-git clone git://github.com/facebook/hhvm.git && \
+git clone git://github.com/facebook/hhvm.git --depth=1 && \
 cd hhvm && \
-git checkout HHVM-3.5 && \
+git checkout HHVM-3.14.1 && \
 git submodule update --init --recursive && \
-export CMAKE_PREFIX_PATH=`pwd`/.. && \
-cd ..
 ```
 
 ----
 
 ## Building HHVM
 
-### Refreshing library cache
-
-```sh
-sudo ldconfig
-```
-
 ### Compiling and installing
 
 ```sh
-cd hhvm && \
+cd ~/hhvm && \
 cmake3 . && \
-make && \
+make -j$(($(nproc)+1)) && \
 sudo make install
 ```
 
 Alternatively compile with Zend Compat layer:
 ```sh
-cd hhvm && \
+cd ~/hhvm && \
 cmake3 -DENABLE_ZEND_COMPAT=ON . && \
 make && \
 sudo make install
