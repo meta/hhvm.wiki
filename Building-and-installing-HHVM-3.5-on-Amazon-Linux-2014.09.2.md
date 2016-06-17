@@ -57,7 +57,14 @@ sudo yum -y install \
 	sqlite-devel \
 	tbb-devel \
 	unixODBC-devel \
+	fribidi-devel \
 ;
+```
+
+OCaml
+```
+sudo yum-config-manager --add-repo http://download.opensuse.org/repositories/home:ocaml/CentOS_6/home:ocaml.repo
+sudo yum install ocaml
 ```
 
 CMake 3 binaries
