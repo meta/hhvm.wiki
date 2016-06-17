@@ -61,6 +61,7 @@ sudo yum -y install \
 	fastlz-devel \
 	enca \
 	re2-devel \
+	cmake3 \
 ;
 ```
 
@@ -73,13 +74,6 @@ sudo yum install ocaml
 Google glog
 ```
 sudo yum install https://storage.googleapis.com/google-code-archive-downloads/v2/code.google.com/google-glog/glog-0.3.0-1.i386.rpm https://storage.googleapis.com/google-code-archive-downloads/v2/code.google.com/google-glog/glog-devel-0.3.0-1.i386.rpm
-```
-
-CMake 3 binaries
-```sh
-cd ~ &&
-wget http://www.cmake.org/files/v3.2/cmake-3.2.0-rc1-Linux-x86_64.tar.gz &&
-tar -zxf cmake-3*
 ```
 
 ### Checkout HHVM and submodules
