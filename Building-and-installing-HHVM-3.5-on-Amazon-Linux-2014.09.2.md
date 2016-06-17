@@ -5,6 +5,7 @@ This process was tested against HHVM 3.5
 ## Dependencies
 
 ```sh
+sudo yum-config-manager --enable epel && \
 sudo yum -y update && \
 sudo yum -y install \
 	autoconf \
