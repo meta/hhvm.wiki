@@ -70,6 +70,7 @@ OCaml
 ```sh
 sudo yum-config-manager --add-repo http://download.opensuse.org/repositories/home:ocaml/CentOS_6/home:ocaml.repo
 sudo yum install ocaml
+sudo yum-config-manager --disable home_ocaml
 ```
 
 Google glog
