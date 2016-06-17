@@ -58,6 +58,9 @@ sudo yum -y install \
 	tbb-devel \
 	unixODBC-devel \
 	fribidi-devel \
+	fastlz-devel \
+	enca \
+	re2-devel \
 ;
 ```
 
