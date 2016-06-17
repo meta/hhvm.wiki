@@ -28,7 +28,7 @@ Here are some guides for how to get HHVM up and running on your distro if you wa
 
 ### Other
 
-* [Amazon Linux 2014.03](Building and installing HHVM on Amazon Linux 2014.03)
+* [Amazon Linux 2016.03](Building and installing HHVM on Amazon Linux 2016.03)
 * [CentOS 5](Building and installing HHVM on CentOS 5)
 * [Debian 6](Building and installing HHVM on Debian 6)
 * [Fedora 19](Building and installing HHVM on Fedora 19)
