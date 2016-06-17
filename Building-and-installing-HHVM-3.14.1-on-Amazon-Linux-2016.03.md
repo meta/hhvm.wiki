@@ -1,4 +1,4 @@
-This process was tested against HHVM 3.14.1
+This process was tested against HHVM 3.14.1 on Amazon Linux 2016.03
 
 ----
 
