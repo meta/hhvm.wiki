@@ -70,6 +70,11 @@ sudo yum-config-manager --add-repo http://download.opensuse.org/repositories/hom
 sudo yum install ocaml
 ```
 
+Google glog
+```
+sudo yum install https://storage.googleapis.com/google-code-archive-downloads/v2/code.google.com/google-glog/glog-0.3.0-1.i386.rpm https://storage.googleapis.com/google-code-archive-downloads/v2/code.google.com/google-glog/glog-devel-0.3.0-1.i386.rpm
+```
+
 CMake 3 binaries
 ```sh
 cd ~ &&
