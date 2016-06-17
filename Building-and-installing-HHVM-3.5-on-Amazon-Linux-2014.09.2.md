@@ -44,6 +44,18 @@ sudo yum -y install \
 	wget \
 	libxslt-devel \
 	ImageMagick-devel \
+        gmp-devel \
+        gperf \
+        libdwarf-devel \
+        libedit-devel \
+        libvpx-devel \
+        libyaml-devel \
+        libzip-devel \
+        lz4-devel \
+        numactl-devel \
+        sqlite-devel \
+        tbb-devel \
+        unixODBC-devel \
 ;
 ```
 
