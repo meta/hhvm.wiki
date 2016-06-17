@@ -149,7 +149,7 @@ sudo ldconfig
 
 ```sh
 cd hhvm && \
-~/cmake-3*/bin/cmake . && \
+cmake3 . && \
 make && \
 sudo make install
 ```
@@ -157,7 +157,7 @@ sudo make install
 Alternatively compile with Zend Compat layer:
 ```sh
 cd hhvm && \
-~/cmake-3*/bin/cmake -DENABLE_ZEND_COMPAT=ON . && \
+cmake3 -DENABLE_ZEND_COMPAT=ON . && \
 make && \
 sudo make install
 ```
