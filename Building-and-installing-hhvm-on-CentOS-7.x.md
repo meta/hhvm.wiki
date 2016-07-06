@@ -6,9 +6,9 @@ Use the following shell script to compile HHVM on CentOS 7.x
     # Update your CentOS first
     yum update -y
 
-    # Then you need to get EPEL repositories
+    # Enable the [EPEL](https://fedoraproject.org/wiki/EPEL) repository
 
-    rpm -Uvh http://dl.fedoraproject.org/pub/epel/7/x86_64/e/epel-release-7-6.noarch.rpm
+    yum install -y epel-release
 
     # Install some dependencies 
 
