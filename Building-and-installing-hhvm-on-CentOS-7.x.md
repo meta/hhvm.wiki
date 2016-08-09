@@ -12,7 +12,7 @@ Use the following shell script to compile HHVM on CentOS 7.x
 
     # Install some dependencies 
 
-    yum install cpp gcc-c++ cmake git psmisc {binutils,boost,jemalloc,numactl}-devel \
+    yum install cpp gcc-c++ cmake3 git psmisc {binutils,boost,jemalloc,numactl}-devel \
     {ImageMagick,sqlite,tbb,bzip2,openldap,readline,elfutils-libelf,gmp,lz4,pcre}-devel \
     lib{xslt,event,yaml,vpx,png,zip,icu,mcrypt,memcached,cap,dwarf}-devel \
     {unixODBC,expat,mariadb}-devel lib{edit,curl,xml2,xslt}-devel \
@@ -31,7 +31,7 @@ Use the following shell script to compile HHVM on CentOS 7.x
 # We have to run. ./configure
 
     # Okay let's go
-    cmake .
+    cmake3 .
     # Multithreads compiling
     make -j$(($(nproc)+1))
     # Compiled?
