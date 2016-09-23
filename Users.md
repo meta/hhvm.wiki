@@ -6,6 +6,7 @@
 * #136 [Etsy](https://codeascraft.com/2015/04/06/experimenting-with-hhvm-at-etsy/)
 * #283 [Weebly](http://www.weebly.com)
 * #389 [Liputan6](http://www.liputan6.com)
+* #834 [Quizlet](https://quizlet.com)
 
 # Others
 * [Bintang.com](http://www.bintang.com)
