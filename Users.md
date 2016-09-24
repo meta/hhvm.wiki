@@ -20,6 +20,7 @@
 * [Hexagram - Native Advertising Exchange](https://hexagram.com/)
 * [Houzz](https://www.houzz.com)
 * Hyves
+* [Instela](https://tr.instela.com)
 * [Miles By Motorcycle](http://miles-by-motorcycle.com/engineeringblog.html)
 * [Miraheze](https://miraheze.org)
 * [PlushForums](https://plushforums.com)
