@@ -56,8 +56,8 @@ make install
 cd ..
 
 # glog
-wget https://google-glog.googlecode.com/files/glog-0.3.3.tar.gz
-tar -xzvf glog-0.3.3.tar.gz
+wget https://github.com/google/glog/archive/v0.3.3.tar.gz
+tar -xzvf v0.3.3.tar.gz
 cd glog-0.3.3
 ./configure --prefix=$CMAKE_PREFIX_PATH
 make -j
