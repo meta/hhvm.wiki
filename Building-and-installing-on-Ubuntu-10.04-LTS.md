@@ -47,9 +47,9 @@ make install
 cd ..
 
 # cmake
-wget http://www.cmake.org/files/v2.8/cmake-2.8.11.2.tar.gz
-tar -xzvf cmake-2.8.11.2.tar.gz
-cd cmake-2.8.11.2
+wget http://www.cmake.org/files/v2.8/cmake-2.8.12.tar.gz
+tar -xzvf cmake-2.8.12.tar.gz
+cd cmake-2.8.12
 ./configure --prefix=$CMAKE_PREFIX_PATH
 make -j
 make install
