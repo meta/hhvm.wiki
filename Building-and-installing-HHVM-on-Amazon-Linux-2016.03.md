@@ -74,9 +74,9 @@ sudo yum-config-manager --disable home_ocaml
 
 Google glog
 ```sh
-wget https://google-glog.googlecode.com/files/glog-0.3.3.tar.gz && \
-tar zxvf glog-0.3.3.tar.gz && \
-cd glog-0.3.3 && \
+wget https://github.com/google/glog/archive/v0.3.4.tar.gz && \
+tar zxvf v0.3.4.tar.gz && \
+cd glog-0.3.4 && \
 ./configure --prefix=/usr && \
 make && \
 sudo make install && \
