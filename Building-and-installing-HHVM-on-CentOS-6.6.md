@@ -114,6 +114,7 @@ mkdir libtool-current && tar -zxvf libtool-current.tar.gz  -C /tmp/libtool-curre
 
 # Install Newer version of libcurl (Needed recent version for HHVM to compile properly - see [here](https://github.com/facebook/hhvm/issues/5850))
 ````
+yum install epel-release -y
 rpm -Uvh http://www.city-fan.org/ftp/contrib/yum-repo/city-fan.org-release-1-13.rhel6.noarch.rpm
 yum install -y libcurl
 ````
