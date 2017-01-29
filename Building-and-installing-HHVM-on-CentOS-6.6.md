@@ -9,7 +9,7 @@ The following has been tested a few times and is working great afaik, if issues,
 3. [Get HHVM](#3-get-hhvm)
 4. [Install CMake](#4-install-cmake-version-302)
 5. [Install Boost](#5-install-boost-version-1580)
-6. [Install Google Glog](#6-install-google-glog-version-033)
+6. [Install Google Glog](#6-install-google-glog-version-034)
 7. [Install Libmemcached](#7-install-libmemcached-version-1018)
 8. [Install JEMalloc](#8-install-jemalloc-version-351)
 9. [Install SQLite](#9-install-sqlite)
@@ -176,19 +176,16 @@ sed -i '/export PATH/i PATH=$PATH:/usr/local/boost/include' ~/.bash_profile
 sed -i '/export PATH/i PATH=$PATH:/usr/local/boost/lib' ~/.bash_profile
 ````
 
-## 6. Install Google Glog Version 0.3.3
+## 6. Install Google Glog Version 0.3.4
 
 ````
 # Get Google Glog
 cd /tmp && \
-    wget https://google-glog.googlecode.com/files/glog-0.3.3.tar.gz -O glog-current.tar.gz
+    wget https://github.com/google/glog/archive/v0.3.4.tar.gz -O glog-current.tar.gz
 
 # Untar Google Glog
 mkdir glog-current && tar -zxvf glog-current.tar.gz  -C /tmp/glog-current --strip-components=1 && \
     cd glog-current
-
-svn checkout http://google-glog.googlecode.com/svn/trunk/ google-glog  && \
-    cd google-glog
 
 # Install Google Glog
 ./configure --prefix=$CMAKE_PREFIX_PATH
