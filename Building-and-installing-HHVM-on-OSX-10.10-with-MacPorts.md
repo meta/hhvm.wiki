@@ -2,20 +2,20 @@
 
 Using Macports is unsupported ([Homebrew](http://docs.hhvm.com/hhvm/installation/building-from-source#mac-os-x-homebrew) is recommended), but should work and require Mac OS X 10.10 or higher.
 
-Currently clang-3.6 is not supported on macOS Sierra or newer on Macports.
-
-Error: clang-3.6 is not supported on macOS Sierra or newer.
-Error: Failed to fetch clang-3.6: unsupported platform
-Error: See /opt/local/var/macports/logs/_Users_c9s_mports_dports_lang_llvm-3.6/clang-3.6/main.log for details.
-Error: Follow https://guide.macports.org/#project.tickets to report a bug.
-
 ### Dependencies
 
-```
+```sh
 sudo port -v install autoconf automake binutils bison boost clang-3.6 cmake \
   elftoolchain gawk google-glog jemalloc libelf libjpeg-turbo libmcrypt \
   libmemcached libpng md5sha1sum ocaml oniguruma5 readline tbb
 ```
+
+Currently clang-3.6 is not supported on macOS Sierra or newer on Macports.
+
+    Error: clang-3.6 is not supported on macOS Sierra or newer.
+    Error: Failed to fetch clang-3.6: unsupported platform
+
+
 
 ### Clone HHVM
 
