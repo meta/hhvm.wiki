@@ -27,6 +27,7 @@
 * [PlushForums](https://plushforums.com)
 * [SIAPKu](http://siapku.com)
 * [SkyFMS.com](http://SkyFMS.com)
+* [Slack](http://slack.com)
 * [Translatewiki.net](https://translatewiki.net/wiki/Thread:Support/HHVM)
 * [Thinking and Computing](http://thinkingandcomputing.com/2014/10/23/hhvm-nginx-on-digitalocean-comprehensive-guide/)
 * [Tuenti] (http://www.tuenti.com/)
