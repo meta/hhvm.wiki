@@ -28,21 +28,21 @@ Here are some guides for how to get HHVM up and running on your distro if you wa
 
 ### Other
 
-* [Amazon Linux 2016.03](Building and installing HHVM on Amazon Linux 2016.03)
-* [CentOS 5](Building and installing HHVM on CentOS 5)
-* [Debian 6](Building and installing HHVM on Debian 6)
-* [Fedora 19](Building and installing HHVM on Fedora 19)
-* [FreeBSD from ports](Building and installing HHVM on FreeBSD from ports)
-* [FreeBSD 8.2](Building and Installing on FreeBSD 8.2)
-* [Gentoo](Building and installing HHVM on Gentoo)
-* [Mac OS X 10.9](Building and installing HHVM on OSX 10.9)
-* [Mac OS X 10.10 with MacPorts](Building and installing HHVM on OSX 10.10 with MacPorts)
-* [Ubuntu 9.10](Building and Installing on Ubuntu 9.10)
-* [Ubuntu 10.04](Building and installing on Ubuntu 10.04 LTS)
-* [Ubuntu 10.10](Building and installing on Ubuntu 10.10)
-* [Ubuntu 11.04](Building and Installing on Ubuntu 11.04)
-* [Ubuntu 11.10](Building and Installing on Ubuntu 11.10)
-* [Ubuntu 12.10](Building and installing HHVM on Ubuntu 12.10)
-* [Ubuntu 13.04](Building and installing HHVM on Ubuntu 13.04)
-* [Ubuntu 14.04](Building and installing HHVM on Ubuntu 14.04)
-* [Ubuntu 14.04 (arm64)](Building and installing HHVM on Ubuntu 14.04 (arm64))
+* [[Amazon Linux 2016.03|Building and installing HHVM on Amazon Linux 2016.03]]
+* [[CentOS 5|Building and installing HHVM on CentOS 5]]
+* [[Debian 6|Building and installing HHVM on Debian 6]]
+* [[Fedora 19|Building and installing HHVM on Fedora 19]]
+* [[FreeBSD from ports|Building and installing HHVM on FreeBSD from ports]]
+* [[FreeBSD 8.2|Building and Installing on FreeBSD 8.2]]
+* [[Gentoo|Building and installing HHVM on Gentoo]]
+* [[Mac OS X 10.9|Building and installing HHVM on OSX 10.9]]
+* [[Mac OS X 10.10 with MacPorts|Building and installing HHVM on OSX 10.10 with MacPorts]]
+* [[Ubuntu 9.10|Building and Installing on Ubuntu 9.10]]
+* [[Ubuntu 10.04|Building and installing on Ubuntu 10.04 LTS]]
+* [[Ubuntu 10.10|Building and installing on Ubuntu 10.10]]
+* [[Ubuntu 11.04|Building and Installing on Ubuntu 11.04]]
+* [[Ubuntu 11.10|Building and Installing on Ubuntu 11.10]]
+* [[Ubuntu 12.10|Building and installing HHVM on Ubuntu 12.10]]
+* [[Ubuntu 13.04|Building and installing HHVM on Ubuntu 13.04]]
+* [[Ubuntu 14.04|Building and installing HHVM on Ubuntu 14.04]]
+* [[Ubuntu 14.04 (arm64)|Building and installing HHVM on Ubuntu 14.04 (arm64)]]
