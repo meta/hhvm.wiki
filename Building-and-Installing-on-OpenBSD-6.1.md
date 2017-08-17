@@ -1,5 +1,4 @@
 > NOTE: This guide is a work in progress.  Please do not rely on it until the guide is complete.
-# Building and Installing on OpenBSD 6.1
 
 This guide assumes that you have set PKG_PATH in your environment and that you installed the X base sets. If you didn't do the latter, it's simple to [do this post-install](https://www.cyberciti.biz/faq/openbsd-install-sets-after-install/).
 
