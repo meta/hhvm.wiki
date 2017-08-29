@@ -1,1 +1,0 @@
-See our [official docs](http://docs.hhvm.com/hhvm/installation/release-schedule)
