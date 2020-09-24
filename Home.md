@@ -1,4 +1,4 @@
-HHVM is an open-source virtual machine designed for executing programs written in [Hack](http://docs.hhvm.com/hack/) and [PHP 5 and 7](http://php.net). HHVM uses a just-in-time compilation approach to achieve superior performance while maintaining the flexibility and ease of use that PHP developers are accustomed to (dynamic features like eval(), rapid run-edit-debug cycle, etc). HHVM is used by Facebook to serve billions of web requests per day.
+HHVM is an open-source virtual machine designed for executing programs written in [Hack](http://docs.hhvm.com/hack/. HHVM uses a just-in-time compilation approach to achieve superior performance while maintaining the flexibility and ease of use that PHP developers are accustomed to (dynamic features like eval(), rapid run-edit-debug cycle, etc). HHVM is used by Facebook to serve billions of web requests per day.
 
 - [Getting Started](http://docs.hhvm.com/hhvm/getting-started/getting-started)
 - [Installing Packages for HHVM](http://docs.hhvm.com/hhvm/installation/introduction)
